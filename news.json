@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T17:54:43+00:00",
+ "generated_at": "2026-11-29T18:27:44+00:00",
  "feeds": [
   "https://feeds.bbci.co.uk/news/business/rss.xml",
   "https://feeds.bbci.co.uk/news/health/rss.xml",
@@ -25,345 +25,394 @@
  "sections": {
   "Top Stories": [
    {
-    "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+    "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-expected-to-affect-travel-for-some-as-millions-head-home-from-thanksgiving-holiday",
     "source": "NPR",
-    "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
-    "published": "2026-11-28T17:32:26+00:00"
+    "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+    "published": "2026-11-29T18:18:29+00:00"
    },
    {
-    "title": "Dozens reported killed in series of Myanmar air attacks",
-    "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-    "source": "Al Jazeera",
-    "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-    "published": "2026-11-28T17:29:28+00:00"
-   },
-   {
-    "title": "Argentina's bid to stop Falklands oil drilling rejected",
-    "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "title": "Antonelli wins in Qatar after offering victory to Russell",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-    "published": "2026-11-28T17:11:37+00:00"
+    "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
+    "published": "2026-11-29T18:14:15+00:00"
    },
    {
-    "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-    "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+    "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-    "published": "2026-11-28T17:07:44+00:00"
+    "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
+    "published": "2026-11-29T18:08:22+00:00"
    },
    {
-    "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
-    "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
-    "source": "Al Jazeera",
-    "summary": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
-    "published": "2026-11-28T17:05:47+00:00"
-   },
-   {
-    "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-    "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-    "source": "Al Jazeera",
-    "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
-    "published": "2026-11-28T17:00:58+00:00"
-   },
-   {
-    "title": "Man arrested on suspicion of murdering girl, 16",
-    "link": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+    "title": "Townsend criticises Scotland's lack of effort and physicality",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crgj31jyzwgno?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "The girl was found at a property in east London on Friday afternoon after fears about her welfare.",
-    "published": "2026-11-28T16:58:09+00:00"
+    "summary": "Scotland head coach Gregor Townsend bemoans his side's lack of physicality as they finish their Nations Championship campaign with a drab defeat by Argentina at Twickenham.",
+    "published": "2026-11-29T17:53:16+00:00"
    },
    {
-    "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-    "published": "2026-11-28T16:53:20+00:00"
+    "summary": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
+    "published": "2026-11-29T17:52:23+00:00"
    },
    {
-    "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-    "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+    "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-    "published": "2026-11-28T16:43:01+00:00"
+    "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
+    "published": "2026-11-29T17:49:25+00:00"
    },
    {
-    "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-    "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+    "title": "'I am here to win' - O'Sullivan targets ninth UK title",
+    "link": "https://www.bbc.co.uk/sport/snooker/articles/cm1wrl7e7g30o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
-    "published": "2026-11-28T16:18:58+00:00"
+    "summary": "Ronnie O'Sullivan delivers a statement of intent by advancing past Jack Lisowski 6-4 into the second round of the UK Championship.",
+    "published": "2026-11-29T17:46:22+00:00"
    },
    {
-    "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-    "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
-    "published": "2026-11-28T16:18:15+00:00"
-   },
-   {
-    "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+    "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+    "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-    "published": "2026-11-28T15:59:08+00:00"
+    "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+    "published": "2026-11-29T17:35:01+00:00"
    },
    {
-    "title": "Mo Salah’s red bus blunder leaves players amused",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
+    "title": "Myanmar air raids kill at least 70 civilians, including children",
+    "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
-    "published": "2026-11-28T15:47:31+00:00"
+    "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+    "published": "2026-11-29T17:32:53+00:00"
    },
    {
-    "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
-    "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Two forces are being investigated after Friday's late night crash on Rugeley Road in Hednesford.",
-    "published": "2026-11-28T15:46:34+00:00"
-   },
-   {
-    "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-    "link": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
+    "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
-    "published": "2026-11-28T15:37:38+00:00"
+    "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
+    "published": "2026-11-29T17:20:51+00:00"
    },
    {
-    "title": "Wales end Nations Championship with hearty win over Japan",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Wales end their year with another victory against Japan, winning 40-10 in a six-try display at the Allianz Stadium in Twickenham.",
-    "published": "2026-11-28T15:26:10+00:00"
-   },
-   {
-    "title": "US environmental agency says no rise in contamination after Iowa detonation",
-    "link": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
+    "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
-    "published": "2026-11-28T15:22:35+00:00"
+    "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
+    "published": "2026-11-29T17:10:25+00:00"
    },
    {
-    "title": "Violence erupts at anti-government protests in Albania",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
+    "title": "What voters in Madrid say they want from Spain’s election",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "Violence erupts at anti-government protests in Albania",
-    "published": "2026-11-28T14:57:51+00:00"
+    "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
+    "published": "2026-11-29T16:51:23+00:00"
    },
    {
-    "title": "Albania police, protesters clash as thousands rally against the government",
-    "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
+    "title": "Why the families of Mexico’s disappeared search its prisons for answers",
+    "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
-    "published": "2026-11-28T14:50:01+00:00"
+    "summary": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?",
+    "published": "2026-11-29T16:45:48+00:00"
    },
    {
-    "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
-    "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
-    "published": "2026-11-28T14:43:12+00:00"
-   },
-   {
-    "title": "Channel 4 executive defends Huw Edwards documentary",
-    "link": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The broadcaster defends its decision to interview the disgraced ex-BBC newsreader in an upcoming documentary.",
-    "published": "2026-11-28T14:42:33+00:00"
-   },
-   {
-    "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+    "title": "College Board says hackers likely used AI to access student accounts",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
     "source": "NPR",
-    "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
-    "published": "2026-11-28T14:28:45+00:00"
+    "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+    "published": "2026-11-29T16:32:50+00:00"
    },
    {
-    "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-    "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-    "source": "Al Jazeera",
-    "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-    "published": "2026-11-28T13:42:53+00:00"
-   },
-   {
-    "title": "Actor and comedian PJ Gallagher dies aged 51",
-    "link": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
+    "title": "Man charged with 16-year-old girl's murder",
+    "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
-    "published": "2026-11-28T13:34:39+00:00"
+    "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+    "published": "2026-11-29T16:20:02+00:00"
+   },
+   {
+    "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
+    "link": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
+    "published": "2026-11-29T16:05:05+00:00"
+   },
+   {
+    "title": "Canadian FM: We’re entering this new world in a position of strength",
+    "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
+    "published": "2026-11-29T16:04:53+00:00"
+   },
+   {
+    "title": "Israeli settlers assault Spanish journalist as troops stand by",
+    "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+    "published": "2026-11-29T15:58:52+00:00"
+   },
+   {
+    "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
+    "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
+    "published": "2026-11-29T15:50:48+00:00"
+   },
+   {
+    "title": "Why is India’s main opposition party protesting against Meta?",
+    "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "Congress party accuses social media giant of censoring content, Meta says it is following India's IT laws.",
+    "published": "2026-11-29T15:45:59+00:00"
+   },
+   {
+    "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
+    "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.",
+    "published": "2026-11-29T15:33:50+00:00"
+   },
+   {
+    "title": "Argentina loses bid to stop Falkland oil drilling",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
+    "published": "2026-11-29T15:30:13+00:00"
+   },
+   {
+    "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
+    "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
+    "published": "2026-11-29T15:13:09+00:00"
+   },
+   {
+    "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
+    "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "It said the incorrect cause of death was recorded for a patient who died during surgery.",
+    "published": "2026-11-29T15:08:54+00:00"
    }
   ],
   "World": [
    {
-    "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-    "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+    "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
+    "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
     "source": "The Guardian",
-    "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected…",
-    "published": "2026-11-28T17:39:53+00:00"
+    "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jones and I spent our day talking to voters ahead of today’s vote. Continue…",
+    "published": "2026-11-29T18:19:48+00:00"
    },
    {
-    "title": "Counter-terrorism police watching far-right group who pose as security guards",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+    "title": "Switzerland votes to ease strict restrictions on arms exports",
+    "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
     "source": "The Guardian",
-    "summary": "Exclusive: Members of British Security UK being monitored after 12 people were arrested over ‘potential serious threat’ to Muslim event Counter-terrorism police are monitoring a far-right group whose members pose as security guards and which has threatened to…",
-    "published": "2026-11-28T17:13:13+00:00"
+    "summary": "Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts Swiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s…",
+    "published": "2026-11-29T18:02:14+00:00"
    },
    {
-    "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-    "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+    "title": "No 10 insists it still intends to bring in law to strip Peter Mandelson of peerage",
+    "link": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
     "source": "The Guardian",
-    "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests…",
-    "published": "2026-11-28T17:09:41+00:00"
+    "summary": "Downing Street says it is committed to bill enabling removal of disgraced peers from the Lords but declines to say when Downing Street has insisted it will bring forward legislation to strip Peter Mandelson of his peerage, after reports the government had…",
+    "published": "2026-11-29T17:55:54+00:00"
    },
    {
-    "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
+    "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
     "source": "The Guardian",
-    "summary": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was killed when the car she was travelling in crashed after a pursuit. The…",
-    "published": "2026-11-28T16:58:03+00:00"
+    "summary": "Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips US lawmakers will demand that Nvidia CEO Jensen Huang tell them what he told Alice Huang during their alleged affair amid concerns China gained access…",
+    "published": "2026-11-29T17:48:30+00:00"
    },
    {
-    "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-    "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-    "source": "The Guardian",
-    "summary": "Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken…",
-    "published": "2026-11-28T16:46:36+00:00"
-   },
-   {
-    "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-    "source": "The Guardian",
-    "summary": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material There are no indications of elevated lead levels in Iowa ’s drinking water following the detonation of the nation’s entire stockpile of lead azide,…",
-    "published": "2026-11-28T16:42:51+00:00"
-   },
-   {
-    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-    "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-    "source": "The Guardian",
-    "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s…",
-    "published": "2026-11-28T16:00:44+00:00"
-   },
-   {
-    "title": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
-    "link": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
-    "source": "The Guardian",
-    "summary": "Update to Crown Court Compendium comes after criticism of defence in Russell Brand’s trial Judges have been told they “should always” inform juries to disregard rape myths in trials, as the official guidance was strengthened after criticism of the defence in…",
-    "published": "2026-11-28T16:00:43+00:00"
-   },
-   {
-    "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-    "source": "The Guardian",
-    "summary": "New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions The rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in New York City after severe storms brought heavy rain, winds and…",
-    "published": "2026-11-28T15:20:13+00:00"
-   },
-   {
-    "title": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
-    "source": "The Guardian",
-    "summary": "One man due to be sentenced in January after pleading guilty to sexually assaulting 17-year-old girl Police investigating claims of widespread sexual abuse of children in Southampton have arrested more than 30 people. One man is due to be sentenced in January…",
-    "published": "2026-11-28T14:55:46+00:00"
-   },
-   {
-    "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-    "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-    "source": "The Guardian",
-    "summary": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of…",
-    "published": "2026-11-28T14:11:53+00:00"
-   },
-   {
-    "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-    "published": "2026-11-28T14:10:01+00:00"
+    "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+    "published": "2026-11-29T17:36:28+00:00"
    },
    {
-    "title": "US regulators eye kratom as overdose deaths mount",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
+    "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+    "link": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
     "source": "The Guardian",
-    "summary": "Kratom advocates say a ‘critical distinction’ should be made between natural and chemically enhanced versions of drug The US government is paying more attention to kratom after the apparent overdose deaths of young people, but advocates say the synthetic drug…",
-    "published": "2026-11-28T14:00:41+00:00"
+    "summary": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firm Creditors to troubled Thames Water are expected to offer the UK government a “golden share” in the utility, giving ministers…",
+    "published": "2026-11-29T17:18:09+00:00"
    },
    {
-    "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+    "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
+    "link": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
     "source": "The Guardian",
-    "summary": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffers historic defeat ‘Worse than anyone feared’: how…",
-    "published": "2026-11-28T13:31:11+00:00"
+    "summary": "Farmers call for review of reintroduction programme after bovine TB detected in two wild beavers The release of wild beavers in England may be under threat after two were found dead with bovine tuberculosis. This disease can be devastating to cattle herds,…",
+    "published": "2026-11-29T17:04:41+00:00"
    },
    {
-    "title": "Argentina fails to block oil drilling off Falkland Islands",
-    "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+    "title": "Man charged with murder of 16-year-old girl in Newham, east London",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
     "source": "The Guardian",
-    "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an…",
-    "published": "2026-11-28T13:22:10+00:00"
+    "summary": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an east London family home. Milon Matubber of Newham will appear at Ealing…",
+    "published": "2026-11-29T16:50:17+00:00"
    },
    {
-    "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-    "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+    "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
     "source": "The Guardian",
-    "summary": "Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian…",
-    "published": "2026-11-28T13:06:42+00:00"
+    "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather The chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced possible foul weather and lingering worries…",
+    "published": "2026-11-29T16:39:45+00:00"
    },
    {
-    "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
-    "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+    "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+    "link": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
     "source": "The Guardian",
-    "summary": "This blog is now closed. Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in…",
-    "published": "2026-11-28T12:38:46+00:00"
+    "summary": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government…",
+    "published": "2026-11-29T15:47:03+00:00"
    },
    {
-    "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-    "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+    "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+    "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
     "source": "The Guardian",
-    "summary": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said. MSF…",
-    "published": "2026-11-28T12:14:49+00:00"
+    "summary": "Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre…",
+    "published": "2026-11-29T15:00:12+00:00"
    },
    {
-    "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
+    "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+    "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
     "source": "The Guardian",
-    "summary": "Concern that settlement to resolve suit against pair may stymie legal claims that involve child sexual abuse material As the clock ticks toward final settlement for a sex-trafficking-related lawsuit against Jeffrey Epstein ’s accountant and attorney, some…",
-    "published": "2026-11-28T12:00:39+00:00"
+    "summary": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government…",
+    "published": "2026-11-29T14:58:55+00:00"
    },
    {
-    "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
-    "link": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-    "source": "The Guardian",
-    "summary": "Democrats pledge aggressive investigations into Trump-allied billionaires and how president’s policies have boosted their bottom lines For an elite circle of Donald Trump billionaire allies who lavished tens of millions of dollars on his campaign, vanity…",
-    "published": "2026-11-28T12:00:39+00:00"
-   },
-   {
-    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-    "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-    "published": "2026-11-28T11:35:34+00:00"
+    "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+    "published": "2026-11-29T14:47:03+00:00"
    },
    {
-    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+    "title": "Switzerland votes to ease strict arms export rules",
+    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+    "published": "2026-11-29T14:09:46+00:00"
+   },
+   {
+    "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+    "link": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
+    "source": "The Guardian",
+    "summary": "Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast For a moment, it seemed the…",
+    "published": "2026-11-29T14:00:14+00:00"
+   },
+   {
+    "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+    "link": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+    "source": "The Guardian",
+    "summary": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government Beleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next…",
+    "published": "2026-11-29T14:00:14+00:00"
+   },
+   {
+    "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+    "link": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+    "source": "The Guardian",
+    "summary": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine Get our daily political email , free app or daily news podcast New alliances are being formed between cattle…",
+    "published": "2026-11-29T14:00:13+00:00"
+   },
+   {
+    "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
+    "link": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+    "source": "The Guardian",
+    "summary": "Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages,…",
+    "published": "2026-11-29T13:00:11+00:00"
+   },
+   {
+    "title": "Mamdani makes strides on criminal justice efforts – after criticism from the left",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
+    "source": "The Guardian",
+    "summary": "New York City mayor ticks off campaign promises with new plans to close Rikers and disband notorious NYPD unit When New York City’s mayor, Zohran Mamdani, unveiled a plan to close the city’s infamous Rikers Island jail last week, he spent much time thanking…",
+    "published": "2026-11-29T13:00:10+00:00"
+   },
+   {
+    "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+    "source": "The Guardian",
+    "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plot A new political nonprofit that aims to recruit “future statesmen” during what it calls America’s “cold civil war”…",
+    "published": "2026-11-29T12:00:09+00:00"
+   },
+   {
+    "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
     "source": "NPR",
-    "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
-    "published": "2026-11-28T11:32:37+00:00"
+    "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+    "published": "2026-11-29T11:46:08+00:00"
    },
    {
-    "title": "Spain to vote in election that could put far right in power for first time since Franco",
-    "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "source": "NPR",
+    "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+    "published": "2026-11-29T11:29:44+00:00"
+   },
+   {
+    "title": "Who will reap the riches of the AI Gilded Age?",
+    "link": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
     "source": "The Guardian",
-    "summary": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first…",
-    "published": "2026-11-28T11:00:39+00:00"
+    "summary": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich.…",
+    "published": "2026-11-29T11:00:07+00:00"
    },
    {
-    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "title": "The Beach Boys co-founder Mike Love dies aged 85",
+    "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-    "published": "2026-11-28T10:34:58+00:00"
+    "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+    "published": "2026-11-29T10:50:34+00:00"
    }
   ],
   "Business": [
+   {
+    "title": "Why solo dining is a rising self-care trend",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+    "published": "2026-11-29T14:37:52+00:00"
+   },
+   {
+    "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+    "source": "NPR",
+    "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+    "published": "2026-11-29T13:31:15+00:00"
+   },
+   {
+    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+    "published": "2026-11-29T08:54:20+00:00"
+   },
+   {
+    "title": "Independent shops pin hopes on Christmas events",
+    "link": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
+    "published": "2026-11-29T07:36:49+00:00"
+   },
+   {
+    "title": "How to cut the cost of Christmas, from dinners to days out",
+    "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
+    "published": "2026-11-29T07:08:06+00:00"
+   },
+   {
+    "title": "What do people think of Translink's off-peak discount ending?",
+    "link": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
+    "published": "2026-11-29T06:50:21+00:00"
+   },
+   {
+    "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+    "source": "NPR",
+    "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+    "published": "2026-11-29T02:03:19+00:00"
+   },
    {
     "title": "Being scammed is 'such a challenge to overcome'",
     "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
@@ -386,25 +435,11 @@
     "published": "2026-11-28T12:07:08+00:00"
    },
    {
-    "title": "Butcher blames costs for closure after 127 years",
-    "link": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
-    "published": "2026-11-28T07:18:47+00:00"
-   },
-   {
     "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
     "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
     "source": "The Guardian",
     "summary": "Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so…",
     "published": "2026-11-28T05:00:30+00:00"
-   },
-   {
-    "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
-    "link": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
-    "source": "The Guardian",
-    "summary": "At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and corrupt ruling class We are at a pivotal moment in history. Never before in human history have so few people held so much wealth and so much…",
-    "published": "2026-11-27T22:10:08+00:00"
    },
    {
     "title": "Will new energy fixes cost more in January?",
@@ -419,13 +454,6 @@
     "source": "The Guardian",
     "summary": "Two-thirds of Black Friday and Cyber Monday sale products were priced the same or lower in previous months Groundwork Collaborative finds, a claim Amazon disputes An Apple Watch on sale for $680. A pair of women’s Hunter yellow rainboots discounted for $127,…",
     "published": "2026-11-27T14:00:12+00:00"
-   },
-   {
-    "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
-    "published": "2026-11-27T10:10:36+00:00"
    },
    {
     "title": "Can luxury save Macy's?",
@@ -447,13 +475,6 @@
     "source": "NPR",
     "summary": "We get the inside scoop in how a Black Friday discount deal comes together.",
     "published": "2026-11-27T09:46:04+00:00"
-   },
-   {
-    "title": "'We're scared to turn our heating on'",
-    "link": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-    "published": "2026-11-27T08:47:00+00:00"
    },
    {
     "title": "How much is your rent in Birmingham?",
@@ -510,30 +531,58 @@
     "source": "BBC News",
     "summary": "Text of the treaties was published this afternoon, alongside legislation designed to enact the bulk of the deal.",
     "published": "2026-11-26T15:23:17+00:00"
-   },
-   {
-    "title": "Norse Atlantic suspends all flights as it faces potential collapse",
-    "link": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The carrier is looking for urgent funding, but will file for bankruptcy without a financial lifeline.",
-    "published": "2026-11-26T14:28:22+00:00"
-   },
-   {
-    "title": "Millions of people to see average monthly mortgage payments rise by £100",
-    "link": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated.",
-    "published": "2026-11-26T14:00:20+00:00"
-   },
-   {
-    "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-    "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
-    "published": "2026-11-26T13:40:46+00:00"
    }
   ],
   "Technology": [
+   {
+    "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+    "link": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+    "source": "The Guardian",
+    "summary": "The application clearly has good uses, but in truth it is being sold to protect us from the world AI itself created I am not using AI to write this article. But without AI this article would not have been written. My AI agent, Muse , sent me an alert that the…",
+    "published": "2026-11-29T13:00:11+00:00"
+   },
+   {
+    "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+    "source": "The Guardian",
+    "summary": "The president’s pressure to reinstate Jensen Huang as CEO is calculated to have increased his personal wealth by $15m If the Republicans’ thumping rejection in the midterms was meant as a rebuke over voters’ fears about rising corruption, Donald Trump’s…",
+    "published": "2026-11-29T11:00:06+00:00"
+   },
+   {
+    "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+    "link": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
+    "source": "The Guardian",
+    "summary": "Many are returning to Leonida’s violent underworld with less spare time and more worries about its family-unfriendly themes After putting his kids to bed last Thursday, Chris Ailey went on a crime spree. He nicked a van and slammed it into a street corner…",
+    "published": "2026-11-29T08:00:03+00:00"
+   },
+   {
+    "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+    "link": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+    "source": "The Guardian",
+    "summary": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems The mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and…",
+    "published": "2026-11-29T06:00:03+00:00"
+   },
+   {
+    "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+    "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
+    "source": "The Guardian",
+    "summary": "The experts who treat gambling and substance misuse are increasingly seeing online shopping addicts, too. But fixing the problem isn’t as simple as just deleting the apps One Monday morning, eight days before I got married, I sat on my bathroom floor staring…",
+    "published": "2026-11-29T06:00:03+00:00"
+   },
+   {
+    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+    "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+    "source": "The Guardian",
+    "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few…",
+    "published": "2026-11-28T18:37:22+00:00"
+   },
+   {
+    "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+    "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+    "source": "The Guardian",
+    "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests…",
+    "published": "2026-11-28T17:09:41+00:00"
+   },
    {
     "title": "Pensions and benefits services still down after 'cyber incident'",
     "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
@@ -556,11 +605,11 @@
     "published": "2026-11-28T12:39:26+00:00"
    },
    {
-    "title": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-    "link": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-    "source": "The Guardian",
-    "summary": "Government took down pensions and benefits portal on Thursday but said regular payments will not be affected A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”, the UK’s former chief…",
-    "published": "2026-11-28T10:52:00+00:00"
+    "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+    "published": "2026-11-28T11:35:34+00:00"
    },
    {
     "title": "Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error",
@@ -577,20 +626,6 @@
     "published": "2026-11-28T08:00:34+00:00"
    },
    {
-    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-    "link": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-    "source": "The Guardian",
-    "summary": "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for banks and governments in as soon as a few…",
-    "published": "2026-11-28T05:00:30+00:00"
-   },
-   {
-    "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-    "link": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-    "source": "The Guardian",
-    "summary": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a…",
-    "published": "2026-11-28T05:00:30+00:00"
-   },
-   {
     "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
     "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
@@ -603,13 +638,6 @@
     "source": "BBC News",
     "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
     "published": "2026-11-28T01:00:00+00:00"
-   },
-   {
-    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-    "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-    "source": "The Guardian",
-    "summary": "Lawsuit also alleging pressure on hardware suppliers comes after Apple sued OpenAI for allegedly poaching employees OpenAI sued Apple on Friday, accusing the company of ⁠stealing its trade secrets ​and discouraging hardware suppliers from working on future…",
-    "published": "2026-11-27T23:28:50+00:00"
    },
    {
     "title": "The Com: the global cybercrime network posing a ‘chilling threat’ to children",
@@ -643,7 +671,7 @@
     "title": "18 cheap US Black Friday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
     "link": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
     "source": "The Guardian",
-    "summary": "We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more The 100+ best Black Friday deals Black Friday deals aren’t reserved for pricey vacuum cleaners and huge TVs. While many of us gravitate toward…",
+    "summary": "We scoured hundreds of sales for the best deals below $50 on heated blankets, packing cubes, sleep masks and more The 150+ best Black Friday deals Black Friday deals aren’t reserved for pricey vacuum cleaners and huge TVs. While many of us gravitate toward…",
     "published": "2026-11-27T12:15:11+00:00"
    },
    {
@@ -661,39 +689,11 @@
     "published": "2026-11-27T10:00:00+00:00"
    },
    {
-    "title": "Pizza history: AI agent’s cardless purchase is a first for UK",
-    "link": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-    "source": "The Guardian",
-    "summary": "Papa John’s order was made without sharing bank security details – tech that could revolutionise shopping Retailers enter the unknown with AI shopping assistants on Black Friday An order of Papa John’s margherita pizzas has become the first purchase in the UK…",
-    "published": "2026-11-27T09:53:11+00:00"
-   },
-   {
-    "title": "Natural England objected to a datacentre. Weeks later ministers threatened to abolish the agency",
-    "link": "https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol",
-    "source": "The Guardian",
-    "summary": "Body urged Bristol city council to reject plan because of risk to nearby protected wildlife and habitats Natural England objected to the building of a large AI datacentre near Bristol weeks before the government threatened to abolish the independent…",
-    "published": "2026-11-27T07:00:57+00:00"
-   },
-   {
     "title": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
     "link": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
     "source": "The Guardian",
     "summary": "Brands know use of agents such as Meta Muse is on the rise but are unlikely to hand them the keys to the shop Have you downloaded Meta’s AI assistant Muse or do you plan to? They promise to find the best Black Friday deals, source Christmas gifts and find the…",
     "published": "2026-11-27T07:00:56+00:00"
-   },
-   {
-    "title": "Slow internet? The best wifi extenders and mesh systems to boost your home network – tested",
-    "link": "https://www.theguardian.com/thefilter/2026/nov/26/best-wifi-extender-repeater-uk",
-    "source": "The Guardian",
-    "summary": "We put 11 range extenders and mesh systems to the test to find the fastest and most reliable for streaming, gaming and working from home • The best office chairs Fast fibre broadband is fantastic – if the wifi signal reaches the part of your home where you…",
-    "published": "2026-11-26T20:00:43+00:00"
-   },
-   {
-    "title": "Dozens of court cases in England and Wales affected by undisclosed AI use in 2026",
-    "link": "https://www.theguardian.com/technology/2026/nov/26/dozens-of-court-cases-in-england-and-wales-affected-by-undisclosed-ai-use-in-2026",
-    "source": "The Guardian",
-    "summary": "Exclusive: Investigation finds at least 25 cases affected by AI-generated witness statements, fictitious case law and nonexistent statutes Undisclosed AI use has affected more than two dozen court cases this year, prompting judges to complain about…",
-    "published": "2026-11-26T12:19:37+00:00"
    },
    {
     "title": "Dressmaker review – delightful business sim is a cut above",
@@ -704,6 +704,55 @@
    }
   ],
   "Science": [
+   {
+    "title": "The Guardian view on social animals: nature can teach us about life, but not how to live | Editorial",
+    "link": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-social-animals-nature-can-teach-us-about-life-but-not-how-to-live",
+    "source": "The Guardian",
+    "summary": "New research shows dolphins benefit from friendship just as humans do. We should welcome the realisation that we’re not so special No less an authority than the World Health Organization recommends friendship for global wellness , drawing on research showing…",
+    "published": "2026-11-29T17:25:14+00:00"
+   },
+   {
+    "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+    "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+    "published": "2026-11-29T15:53:06+00:00"
+   },
+   {
+    "title": "Blue Planet III shows thriving bluefin tuna",
+    "link": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
+    "published": "2026-11-29T12:31:23+00:00"
+   },
+   {
+    "title": "The stone that helped Darwin study earthworms",
+    "link": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
+    "published": "2026-11-29T11:31:19+00:00"
+   },
+   {
+    "title": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
+    "link": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
+    "source": "The Guardian",
+    "summary": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on…",
+    "published": "2026-11-29T07:00:03+00:00"
+   },
+   {
+    "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+    "published": "2026-11-28T21:24:22+00:00"
+   },
+   {
+    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+    "published": "2026-11-28T19:54:16+00:00"
+   },
    {
     "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
     "link": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
@@ -822,228 +871,242 @@
     "source": "BBC News",
     "summary": "A semi-truck carrying mail was left straddling an off-ramp and an overpass in Toledo, Ohio on Thanksgiving Day during severe weather in the US.",
     "published": "2026-11-27T04:43:49+00:00"
-   },
-   {
-    "title": "Inside the control room feeding your weather app",
-    "link": "https://www.bbc.co.uk/weather/videos/c6y0xq8y757ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "BBC Weather's Matt Taylor takes us on a tour of the Met Office control room.",
-    "published": "2026-11-27T00:09:30+00:00"
-   },
-   {
-    "title": "This week in science: anxiety in college students, potatoes on the moon and whale snot",
-    "link": "https://www.npr.org/2026/11/26/nx-s1-6044622/this-week-in-science-anxiety-in-college-students-potatoes-on-the-moon-and-whale-snot",
-    "source": "NPR",
-    "summary": "Science reporters Nate Rott and Sanden Totten talk about the growing risk of anxiety among college students, a simulation of growing potatoes on the Moon, and the genetic secrets in whale snot.",
-    "published": "2026-11-26T22:55:53+00:00"
-   },
-   {
-    "title": "Watch: Man and dog narrowly escape powerful king tide in Oregon",
-    "link": "https://www.bbc.co.uk/news/videos/cm4gnje836x2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Both the man and his dog escaped unharmed, the police department says.",
-    "published": "2026-11-26T21:51:16+00:00"
-   },
-   {
-    "title": "BBC Inside Science",
-    "link": "https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "One of the greatest problems in the history of mathematics has been solved by AI.",
-    "published": "2026-11-26T21:00:00+00:00"
-   },
-   {
-    "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-    "link": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins.",
-    "published": "2026-11-26T19:26:16+00:00"
-   },
-   {
-    "title": "Fireball steals the show during Thanksgiving drone display in Indiana",
-    "link": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
-    "published": "2026-11-26T16:18:30+00:00"
-   },
-   {
-    "title": "Contraceptive pill usage in Great Britain fell drastically in last decade, research finds",
-    "link": "https://www.theguardian.com/society/2026/nov/26/contraceptive-pill-usage-in-great-britain-fell-drastically-in-last-decade-research-finds",
-    "source": "The Guardian",
-    "summary": "Survey published in Lancet reveals ‘hormonal hesitancy’ on the rise – with implants and injections also increasingly spurned The number of young women using hormonal contraception fell drastically in the past decade, with social media fuelling the “hormonal…",
-    "published": "2026-11-26T13:00:51+00:00"
    }
   ],
   "Sports": [
    {
-    "title": "Difficult to be positive after Brentford loss - Pochettino",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+    "title": "Arsenal v Manchester City: Premier League – live",
+    "link": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
+    "source": "The Guardian",
+    "summary": "⚽️ Premier League updates from the 4.30pm GMT kick-off ⚽️ Live match centre | Latest table | Follow us on BlueSky Declan Rice is the shock absentee from the Arsenal team. He picked up a dead leg in the Champions League game against Borussia Dortmund on…",
+    "published": "2026-11-29T18:19:22+00:00"
+   },
+   {
+    "title": "NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live",
+    "link": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
+    "source": "The Guardian",
+    "summary": "Howard Bryant: Rodgers exposes the NFL’s underbelly Tagovailoa released by Falcons | And message Graham It’s GOOD! Ravens 0-3 Texans 11:30, 1st quarter K Fairbairn 41 yard field goal Continue reading...",
+    "published": "2026-11-29T18:18:54+00:00"
+   },
+   {
+    "title": "South Africa v France: Nations Championship rugby union final – live",
+    "link": "https://www.theguardian.com/sport/live/2026/nov/29/south-africa-v-france-nations-championship-rugby-union-final-live",
+    "source": "The Guardian",
+    "summary": "Nations Championship updates; 4.40pm GMT kick-off Sign up to get The Breakdown newsletter | Email Daniel Big cheers for Dupont, Jalibert and Ramos when their names were called out by the announcer. Is there a better 9-10-15 axis in the game? Continue…",
+    "published": "2026-11-29T18:17:31+00:00"
+   },
+   {
+    "title": "Final-frame brilliance sees O'Sullivan beats Lisowski in opener",
+    "link": "https://www.bbc.co.uk/sport/articles/c6742jl79gxjo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
-    "published": "2026-11-28T17:42:12+00:00"
+    "summary": "Ronnie O'Sullivan progresses to the next round of the UK Championship after a stylish victory over fellow countryman Jack Lisowski, with a vintage 133 clearance in the final frame.",
+    "published": "2026-11-29T18:16:57+00:00"
    },
    {
-    "title": "Qatar Grand Prix: Formula One qualifying – live",
-    "link": "https://www.theguardian.com/sport/live/2026/nov/28/qatar-grand-prix-formula-1-qualifying-live",
-    "source": "The Guardian",
-    "summary": "Updates from qualifying at Lusail International Circuit Get in touch: email Philip and follow us on BlueSky What abut the drivers? Russell could really do with bettering Verstappen and a few others this weekend, and move up to third in the standings before…",
-    "published": "2026-11-28T17:41:49+00:00"
-   },
-   {
-    "title": "Ipswich Town v Aston Villa: Premier League – live",
-    "link": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
-    "source": "The Guardian",
-    "summary": "️⚽️ U️pdates from 5.30pm (GMT) kick-off at Portman Road ⚽️ Get in touch: mail Scott about the game Ipswich kick off and immediately give the ball away. Jackson runs at their defence but is dispossessed. Lukic counters … then on 18 seconds, Kamara is booked…",
-    "published": "2026-11-28T17:41:16+00:00"
-   },
-   {
-    "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
-    "link": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
-    "source": "The Guardian",
-    "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under their new manager Scott…",
-    "published": "2026-11-28T17:32:46+00:00"
-   },
-   {
-    "title": "England v New Zealand: Nations Championship rugby union – live",
-    "link": "https://www.theguardian.com/sport/live/2026/nov/28/england-v-new-zealand-nations-championship-rugby-union-live",
-    "source": "The Guardian",
-    "summary": "U️pdates from third-place match; 4.40pm (GMT) start Get in touch: mail Lee about the game 4 mins . NZ have the ball back but are struggling to make ground due to the England defence getting up quick and truncating their attempts to play. It doens’t take long…",
-    "published": "2026-11-28T17:31:55+00:00"
-   },
-   {
-    "title": "Manchester United 0-4 Brentford, Leeds 3-0 Coventry, and more: football clockwatch – as it happened",
-    "link": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
-    "source": "The Guardian",
-    "summary": "Brentford romped to their first win at Old Trafford since 1937, while a last-gasp, twice-taken penalty put Rangers top in Scotland Rangers (4-2-3-1) Pandur; Sterling, Fernandez, Makhanya, Rommens; Raskin, Chukwuani; Curtis, Gassama, Kim; Naderi. Subs: Kelly,…",
-    "published": "2026-11-28T17:28:23+00:00"
-   },
-   {
-    "title": "Europe-chasing Leeds can 'dream big' - Farke",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
+    "title": "Dunloy through to All-Ireland camogie final",
+    "link": "https://www.bbc.co.uk/sport/articles/cq99e30k9zzvo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
-    "published": "2026-11-28T17:23:45+00:00"
+    "summary": "Dunloy are through to the All-Ireland Club Camogie final with a 1-9 to 0-11 victory over Dicksboro in Carlow.",
+    "published": "2026-11-29T18:11:19+00:00"
    },
    {
-    "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
-    "link": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-    "source": "The Guardian",
-    "summary": "Munich captain sent off in 0-0 at Hamburg Schalke shattered in record 8-1 defeat by Paderborn Bayern Munich were held to a scoreless draw away at Hamburg in the Bundesliga on Saturday, with their captain Joshua Kimmich sent off in the first half for a hair…",
-    "published": "2026-11-28T17:12:21+00:00"
-   },
-   {
-    "title": "Whose Man Utd days look numbered? Player ratings",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+    "title": "Palace 'embarrassing' in defeat but can they turn it around?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
-    "published": "2026-11-28T17:04:43+00:00"
+    "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
+    "published": "2026-11-29T18:08:47+00:00"
    },
    {
-    "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
-    "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
-    "source": "The Guardian",
-    "summary": "Utter despair for Mauricio Pochettino’s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. Keith Andrews’ team made this fine history for the club because they were ruthless – Callum Wilson’s double…",
-    "published": "2026-11-28T17:03:40+00:00"
-   },
-   {
-    "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-    "link": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-    "source": "The Guardian",
-    "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after playing almost a third of their games, having made light work of a meek Coventry. Sean Longstaff’s double…",
-    "published": "2026-11-28T16:54:51+00:00"
-   },
-   {
-    "title": "Steelers overcome Rodgers drama with win over Broncos",
-    "link": "https://www.bbc.co.uk/sport/american-football/videos/c69vw7dyr9v3o?at_medium=RSS&at_campaign=rss",
+    "title": "Brilliant Musetti beats Jodar in incredible Davis Cup encounter",
+    "link": "https://www.bbc.co.uk/sport/tennis/videos/c6kgrk2jv9z4o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Pittsburgh Steelers score 27 points to beat a toothless Denver Broncos side, following a drama-filled week during which they released starting quarterback Aaron Rodgers after publically criticising the franchise.",
-    "published": "2026-11-28T16:32:33+00:00"
+    "summary": "Lorenzo Musetti gives Italy the advantage in the Davis Cup final by winning a spellbinding match against Rafael Jodar, featuring a host of unbelievable shots.",
+    "published": "2026-11-29T18:01:57+00:00"
    },
    {
-    "title": "Horse racing live: Wendigo wows big syndicate with Coral Gold Cup victory – as it happened",
-    "link": "https://www.theguardian.com/sport/live/2026/nov/28/horse-racing-live-newcastle-and-newburys-coral-gold-cup-latest-updates",
-    "source": "The Guardian",
-    "summary": "Seven-year-old gelding delights 4,000-strong RC Syndicate by staying on brilliantly in the home straight at Newbury Off to Newcastle next for the Rehearsal Chase at 1.25, a three-mile handicap chase that has – in the fairly distant past, admittedly – been a…",
-    "published": "2026-11-28T16:25:58+00:00"
-   },
-   {
-    "title": "Farrell says low Twickenham crowd for Ireland win 'a shame'",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crn4kw7yp8jko?at_medium=RSS&at_campaign=rss",
+    "title": "Bayern keeper Neuer to retire at end of season",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Ireland head coach Andy Farrell says it was a \"shame\" his side's Nations Championship victory over Australia was played in front of a low crowd at Twickenham's Allianz Stadium.",
-    "published": "2026-11-28T16:17:22+00:00"
+    "summary": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
+    "published": "2026-11-29T17:58:44+00:00"
    },
    {
-    "title": "Wales 40-10 Japan - highlights",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/cw987djzvdmjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "Watch the best of the action as Wales round off their Nations Championship campaign with a 40-10 win against Japan.",
-    "published": "2026-11-28T15:53:51+00:00"
-   },
-   {
-    "title": "Favourite Wendigo wins Gold Cup thriller at Newbury",
-    "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cmze7wyxy9yjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "Pre-race favourite Wendigo edges past Regent's Stroll in a thrilling sprint finish at Newbury to win the Gold Cup for jockey Gavin Sheehan.",
-    "published": "2026-11-28T15:44:17+00:00"
-   },
-   {
-    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
-    "link": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+    "title": "Qatar Grand Prix: F1 world champion Kimi Antonelli wins 10th race of season – as it happened",
+    "link": "https://www.theguardian.com/sport/live/2026/nov/29/qatar-grand-prix-formula-one-race-updates-live",
     "source": "The Guardian",
-    "summary": "Steve Evans on the brink after 3-1 home defeat Former England full-back last coached Serie B’s Cesena Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole…",
-    "published": "2026-11-28T15:29:35+00:00"
+    "summary": "Kimi Antonelli eased to victory in Lusail after George Russell’s run off bad luck continued The warm-up lap is under way – the start is imminent; a vital one given how passing could be challenging today. Ted Kravitz confirms that Ferrari have fixed the “small…",
+    "published": "2026-11-29T17:55:49+00:00"
    },
    {
-    "title": "Wales 40 – 10 Japan: Nations Championship rugby union – as it happened",
-    "link": "https://www.theguardian.com/sport/live/2026/nov/28/wales-v-japan-nations-championship-rugby-union-live",
+    "title": "Kimi Antonelli wins 10th race of season at F1 Qatar GP after debris dashes Russell’s hopes",
+    "link": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck",
     "source": "The Guardian",
-    "summary": "️Morgan and Adams doubles deliver a comfortable Wales win at Twickenham 6 mins. A Kitahara angled grubber forces Adams to turn and defend in the corner of his 22. He has time to mop it up and set up a clearance. Japan have had all the ball so far but making…",
-    "published": "2026-11-28T15:10:03+00:00"
+    "summary": "Mercedes secure one-two with dominant display at Lusail Piastri third, Verstappen fourth and Norris in fifth Kimi Antonelli won the Qatar Grand Prix taking a dominant victory for Mercedes as the team demonstrated complete control at the front of the field…",
+    "published": "2026-11-29T17:48:11+00:00"
    },
    {
-    "title": "Marc Márquez’s bike catches fire to delay final sprint of MotoGP career",
-    "link": "https://www.theguardian.com/sport/2026/nov/28/marc-marquezs-bike-fire-delay-final-sprint-motogp-ducati",
+    "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
+    "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
     "source": "The Guardian",
-    "summary": "Spaniard forced to leap off Ducati on Valencia start line Aprilia’s Marco Bezzecchi leads from start to finish Aprilia’s Marco Bezzecchi led from start to finish to win Saturday’s ⁠MotoGP sprint in Valencia, while Marc Márquez, the retiring world champion,…",
-    "published": "2026-11-28T14:55:32+00:00"
+    "summary": "Barcelona move five points clear at La Liga summit Napoli’s stuttering season continues against Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five points clear at ⁠the top of ​La…",
+    "published": "2026-11-29T17:42:42+00:00"
    },
    {
-    "title": "Alcaraz sends Spain into Davis Cup final with dominant win against Fery",
-    "link": "https://www.bbc.co.uk/sport/tennis/videos/cmp3vqkkyvd7o?at_medium=RSS&at_campaign=rss",
+    "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Carlos Alcaraz produces a dominant victory against Great Britain's Arthur Fery to send Spain into the final of the Davis Cup.",
-    "published": "2026-11-28T14:51:07+00:00"
+    "summary": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+    "published": "2026-11-29T17:33:55+00:00"
    },
    {
-    "title": "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
-    "link": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
+    "title": "UK Championship match schedule, results & BBC TV coverage",
+    "link": "https://www.bbc.co.uk/sport/snooker/articles/cke8r17en52qo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Carlos Alcaraz says playing in the Davis Cup final will be \"one of the most important days in my life\" after Spain beat Great Britain 2-0.",
-    "published": "2026-11-28T14:43:43+00:00"
+    "summary": "The 2026 UK Championship starts on Saturday in York - check out the match schedule, seeds, prize money, previous winners and BBC TV coverage times.",
+    "published": "2026-11-29T17:17:07+00:00"
    },
    {
-    "title": "Fan shoves Luka Dončić after Spurs eliminate Lakers from NBA Cup",
-    "link": "https://www.theguardian.com/sport/2026/nov/28/spurs-lakers-nba-cup-luka-doncic-fan-shove",
+    "title": "McPake’s stunner helps Hearts grab slice of revenge on damaging weekend for Celtic",
+    "link": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
     "source": "The Guardian",
-    "summary": "Spurs erase 20-point deficit to reach quarter-finals Courtside fan ejected after shoving Luka Dončić LeBron James leads 76ers into knockout rounds The San Antonio Spurs erased a 20-point deficit to beat the Los Angeles Lakers 99-96 on Friday and book a place…",
-    "published": "2026-11-28T14:14:58+00:00"
+    "summary": "It will take a title or even trophy win for Hearts at the expense of Celtic to mean true redemption for events of May. Nonetheless, Gorgie went giddy at this success for men who swaggered in maroon. Celtic, who thumped Hearts 7-1 to rub salt into open wounds…",
+    "published": "2026-11-29T16:59:37+00:00"
    },
    {
-    "title": "Ilia Malinin recovers from opening error to win NHK Trophy and reach Grand Prix Final",
-    "link": "https://www.theguardian.com/sport/2026/nov/28/ilia-malinin-nhk-trophy-grand-prix-final-figure-skating",
-    "source": "The Guardian",
-    "summary": "Malinin lands four quads after opening error American sets world record in short program Jia Shin denies Japan a sweep of women’s events Ilia Malinin recovered from a mistake on his opening jump to win the NHK Trophy on Saturday and qualify for next month’s…",
-    "published": "2026-11-28T14:02:35+00:00"
-   },
-   {
-    "title": "England call up Wubben-Moy for World Cup play-off",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
+    "title": "A privilege to have 'special' Maddison - De Zerbi",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-    "published": "2026-11-28T13:41:04+00:00"
+    "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
+    "published": "2026-11-29T16:54:41+00:00"
+   },
+   {
+    "title": "Rose delights in 'remarkable' Bournemouth winning run",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
+    "published": "2026-11-29T16:48:06+00:00"
+   },
+   {
+    "title": "Brighton 0-1 Newcastle, Sunderland 0-2 Tottenham, and more: Premier League – as it happened",
+    "link": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+    "source": "The Guardian",
+    "summary": "The Seagulls slipped up for a second successive week while Bournemouth made it 11 straight victories Dominic Booth is here and the football is not far away – kick-off is in 15 minutes’ time. Manchester United will be bottom of the Premier League if Crystal…",
+    "published": "2026-11-29T16:29:47+00:00"
+   },
+   {
+    "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth",
+    "link": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
+    "source": "The Guardian",
+    "summary": "Another defeat for Brighton. Their dream sequence is coming to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much on, though losing their last game before…",
+    "published": "2026-11-29T16:25:20+00:00"
+   },
+   {
+    "title": "James Maddison scores direct from corner as Tottenham win at 10-man Sunderland",
+    "link": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+    "source": "The Guardian",
+    "summary": "Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds. Almost eight months on from Roberto De Zerbi’s first game in charge of a then relegation-threatened…",
+    "published": "2026-11-29T16:23:49+00:00"
+   },
+   {
+    "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
+    "link": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
+    "source": "The Guardian",
+    "summary": "A match that began in autumn sunshine ended in wintry darkness and you don’t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a newly promoted side for the third time this season, Palace remain rock bottom of…",
+    "published": "2026-11-29T16:17:49+00:00"
+   },
+   {
+    "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+    "link": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
+    "source": "The Guardian",
+    "summary": "Bournemouth extended their club-record winning streak to 11 matches as Justin Kluivert’s second-half goal secured a 2-1 triumph over Fulham at Craven Cottage. This astonishing run from Marco Rose’s side is beginning to feel like it might never end, so…",
+    "published": "2026-11-29T16:17:21+00:00"
+   },
+   {
+    "title": "Scotland well beaten by Argentina in Nations Championship",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
+    "published": "2026-11-29T16:08:55+00:00"
+   },
+   {
+    "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+    "link": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+    "source": "The Guardian",
+    "summary": "Liverpool head coach says draw ‘not a good point for us’ David Moyes pleased with ‘a committed performance’ Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a halt in the 249th Merseyside derby…",
+    "published": "2026-11-29T15:54:34+00:00"
+   },
+   {
+    "title": "How fast-moving Crocombe slowed it down to seal series win",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
+    "published": "2026-11-29T15:45:13+00:00"
    }
   ],
   "Health": [
+   {
+    "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+    "link": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+    "source": "The Guardian",
+    "summary": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cuts Pharmacists reduce pressure on GP surgeries, improve people’s health and identify the warning signs of serious conditions. In England, about 1,200…",
+    "published": "2026-11-29T17:30:14+00:00"
+   },
+   {
+    "title": "Wales' largest health board won't be broken up, minister says",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Mabon ap Gwynfor says Betsi Cadwaladr health board needs \"stability\" following another damning report.",
+    "published": "2026-11-29T17:25:43+00:00"
+   },
+   {
+    "title": "Here's how to safely store and eat your holiday leftovers",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
+    "source": "NPR",
+    "summary": "NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.",
+    "published": "2026-11-29T13:31:12+00:00"
+   },
+   {
+    "title": "Paramedic talks mental health with Prince William",
+    "link": "https://www.bbc.co.uk/news/articles/cq0l36pdknp1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Joe Cartwright says more support is needed for front-line workers who are dealing with trauma.",
+    "published": "2026-11-29T12:22:07+00:00"
+   },
+   {
+    "title": "Heal with the Princess of Wales",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035ltp?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Acquired for the BBC, the princess’s deeply personal film explores life beyond diagnosis.",
+    "published": "2026-11-29T12:00:00+00:00"
+   },
+   {
+    "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+    "source": "NPR",
+    "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
+    "published": "2026-11-29T12:00:00+00:00"
+   },
+   {
+    "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+    "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+    "published": "2026-11-29T00:06:11+00:00"
+   },
+   {
+    "title": "Investigation under way into E.coli outbreak linked to nursery",
+    "link": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
+    "published": "2026-11-28T23:41:19+00:00"
+   },
+   {
+    "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+    "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+    "published": "2026-11-28T18:02:35+00:00"
+   },
    {
     "title": "New Swedish clinic offers autism and ADHD reassessments",
     "link": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
@@ -1057,6 +1120,13 @@
     "source": "The Guardian",
     "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support…",
     "published": "2026-11-28T16:00:43+00:00"
+   },
+   {
+    "title": "US regulators eye kratom as overdose deaths mount",
+    "link": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
+    "source": "The Guardian",
+    "summary": "Kratom advocates say a ‘critical distinction’ should be made between natural and chemically enhanced versions of drug The US government is paying more attention to kratom after the apparent overdose deaths of young people, but advocates say the synthetic drug…",
+    "published": "2026-11-28T14:00:41+00:00"
    },
    {
     "title": "‘I thought I could outsmart biology’: more and more women are freezing their eggs – but what happens next?",
@@ -1132,7 +1202,7 @@
     "title": "Parents urged to vaccinate children for flu as hospital cases surge in England",
     "link": "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
     "source": "The Guardian",
-    "summary": "Pharmacies being asked to administer jabs to children for first time amid NHS pre-Christmas vaccination push Parents are being urged to make sure their children are vaccinated against flu before Christmas amid a surge in hospitalisations, with pharmacies…",
+    "summary": "Pharmacies being asked to administer vaccinations to children for first time amid NHS pre-Christmas push Parents are being urged to make sure their children are vaccinated against flu before Christmas amid a surge in hospitalisations, with pharmacies being…",
     "published": "2026-11-27T15:52:57+00:00"
    },
    {
@@ -1141,76 +1211,6 @@
     "source": "BBC News",
     "summary": "The Princess of Wales is seen joining a cancer support group in newly-released footage from a forthcoming documentary called Heal.",
     "published": "2026-11-27T15:38:55+00:00"
-   },
-   {
-    "title": "What's behind the surge in severe flu cases?",
-    "link": "https://www.bbc.co.uk/news/videos/cwq6e8pez0j7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "A surge in severe cases of flu has prompted health officials in England to urge those most at risk to get vaccinated as soon as possible.",
-    "published": "2026-11-27T13:23:13+00:00"
-   },
-   {
-    "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
-    "link": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
-    "source": "NPR",
-    "summary": "Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to keep your mind sharp.",
-    "published": "2026-11-27T10:00:00+00:00"
-   },
-   {
-    "title": "NHS boss warns of 'horrible spike' in flu as hospital admissions surge",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Health officials are urging those at risk of getting flu to get vaccinated as soon as possible.",
-    "published": "2026-11-27T09:57:37+00:00"
-   },
-   {
-    "title": "Is it a cold, flu or Covid? How to tell the difference",
-    "link": "https://www.bbc.co.uk/news/articles/cly1rryv2ryo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "How to tell if you have cold, flu or Covid and how to look after yourself.",
-    "published": "2026-11-27T09:43:38+00:00"
-   },
-   {
-    "title": "Boss who quit £225k role at Wales' worst performing health board drops new job",
-    "link": "https://www.bbc.co.uk/news/articles/c9zr5681k382o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Carol Shillabeer had been due to take up a new post at a health board in north west England in 2027.",
-    "published": "2026-11-27T06:59:28+00:00"
-   },
-   {
-    "title": "Nature walks 'another tool' in mental health fight",
-    "link": "https://www.bbc.co.uk/news/articles/cqzr56ny5rkpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The Hope Haven hub is encouraging people to step outside in an effort to improve their well-being.",
-    "published": "2026-11-27T06:07:11+00:00"
-   },
-   {
-    "title": "'We feed and wash her': Severe ME leaves woman bedbound for five years",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2d9dxdjdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Shauna Chambers says her partner Row was \"full of energy\" but now cannot tolerate light or noise.",
-    "published": "2026-11-27T06:06:31+00:00"
-   },
-   {
-    "title": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
-    "link": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank",
-    "source": "The Guardian",
-    "summary": "Human rights groups report increasing attacks on Palestinian healthcare workers Yousef Diriyeh and his son Hadi, both paramedics in the occupied West Bank, were lifting a wounded young woman into their ambulance when they heard shots crack and bullets whistle…",
-    "published": "2026-11-27T06:00:57+00:00"
-   },
-   {
-    "title": "Reform UK pledges to scrap hospital parking fees in England",
-    "link": "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The party says it would compensate NHS trusts for lost fees by charging foreign nationals more for care.",
-    "published": "2026-11-27T06:00:41+00:00"
-   },
-   {
-    "title": "Experience: I snapped my thigh in half playing a Thanksgiving party game",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/nov/27/experience-snapped-thigh-in-half-playing-thanksgiving-party-game",
-    "source": "The Guardian",
-    "summary": "Getting over-competitive during a party left me with a broken bone. A family member’s video of the crucial moment went viral and I became ‘the femur guy’ My wife, Diana, and I come from big families, so Thanksgiving means wall-to-wall parties. Last year we…",
-    "published": "2026-11-27T05:00:54+00:00"
    }
   ]
  }
