@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:45:27+00:00",
+ "generated_at": "2026-12-17T16:13:59+00:00",
  "feeds": [
   "https://feeds.bbci.co.uk/news/business/rss.xml",
   "https://feeds.bbci.co.uk/news/health/rss.xml",
@@ -25,223 +25,484 @@
  "sections": {
   "Top Stories": [
    {
-    "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+    "title": "A fairy-tale comedy about a troll, a ghost and a witch",
     "link": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
     "source": "BBC News",
-    "summary": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
+    "summary": "A fairy-tale comedy about triumphing over the worst baddies around.",
     "published": "2026-12-25T15:36:00+00:00"
    },
    {
-    "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-    "published": "2026-12-16T19:26:16+00:00"
-   },
-   {
-    "title": "New York AG probes Nvidia board on CEO’s affair",
-    "link": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-    "source": "Al Jazeera",
-    "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
-    "published": "2026-12-16T19:24:52+00:00"
-   },
-   {
-    "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "published": "2026-12-16T19:24:43+00:00"
-   },
-   {
-    "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-    "source": "Al Jazeera",
-    "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
-    "published": "2026-12-16T18:53:17+00:00"
-   },
-   {
-    "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
-    "link": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
-    "source": "Al Jazeera",
-    "summary": "A bill that could compel the release of more Epstein documents will automatically become law if Trump does not act.",
-    "published": "2026-12-16T18:46:44+00:00"
-   },
-   {
-    "title": "Man who plotted terror attacks jailed for 20 years",
-    "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
-    "published": "2026-12-16T18:44:57+00:00"
-   },
-   {
-    "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+    "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
     "source": "NPR",
-    "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
-    "published": "2026-12-16T18:37:36+00:00"
+    "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+    "published": "2026-12-17T16:00:00+00:00"
    },
    {
-    "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
-    "link": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai?traffic_source=rss",
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+    "published": "2026-12-17T15:55:52+00:00"
+   },
+   {
+    "title": "Sicily to offer €500 a month to stop young people leaving",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+    "published": "2026-12-17T15:54:00+00:00"
+   },
+   {
+    "title": "Medical experts submit new report to challenge Letby appeal evidence",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
+    "published": "2026-12-17T15:52:53+00:00"
+   },
+   {
+    "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "The PM will reveal his ‘Plan for Britain’ on Thursday.",
-    "published": "2026-12-16T18:31:27+00:00"
+    "summary": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+    "published": "2026-12-17T15:43:36+00:00"
    },
    {
-    "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-    "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
+    "title": "Nortje derails England's solid start to Fleming era",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+    "published": "2026-12-17T15:43:03+00:00"
+   },
+   {
+    "title": "US population sees sharp decline in growth as more leave country than enter",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The revelation comes in new US Census Bureau data released on Thursday, which covers the 12 months to July 2026.",
+    "published": "2026-12-17T15:42:49+00:00"
+   },
+   {
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+    "published": "2026-12-17T15:34:08+00:00"
+   },
+   {
+    "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+    "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for 'training exercises'.",
-    "published": "2026-12-16T18:30:20+00:00"
+    "summary": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+    "published": "2026-12-17T15:30:49+00:00"
    },
    {
-    "title": "Welsh teams 'not a serious option' to join Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
+    "title": "Alleged targeting of Algerians by British Transport Police investigated",
+    "link": "https://www.bbc.co.uk/news/articles/cwr7gg02x2m7o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
-    "published": "2026-12-16T18:28:51+00:00"
+    "summary": "Sergeants allegedly told officers to target Algerians for stop and search, the police watchdog says.",
+    "published": "2026-12-17T14:59:10+00:00"
    },
    {
-    "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
-    "link": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss",
+    "title": "EU fines TikTok $2 billion over ‘harmful impact’ on users",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "Ferran Torres and Quinten Ndjantou net in Paris-Saint Germain's 2-0 win over Mamelodi Sundowns of South Africa.",
-    "published": "2026-12-16T18:23:42+00:00"
+    "summary": "TikTok has been fined a record 1.9 billion euros ($2.1bn) by the European Commission over its “addictive” features.",
+    "published": "2026-12-17T14:57:21+00:00"
    },
    {
-    "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+    "title": "Watch: Key measures in Burnham's 10-year plan",
+    "link": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are.",
+    "published": "2026-12-17T14:49:02+00:00"
+   },
+   {
+    "title": "US Air Force officer first to be discharged for opposing Iran war",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
-    "published": "2026-12-16T18:22:32+00:00"
+    "summary": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
+    "published": "2026-12-17T14:47:50+00:00"
    },
    {
-    "title": "New BBC licence fee plan for every household set out by Nandy",
-    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
+    "link": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-    "published": "2026-12-16T18:20:26+00:00"
+    "summary": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
+    "published": "2026-12-17T14:33:15+00:00"
    },
    {
-    "title": "Ex-MP guilty of sexually assaulting woman",
-    "link": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
-    "published": "2026-12-16T17:53:35+00:00"
-   },
-   {
-    "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-    "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+    "title": "Kataib Hezbollah fighters leave central Iraq after order",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
     "source": "Al Jazeera",
-    "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
-    "published": "2026-12-16T17:52:13+00:00"
+    "summary": "Kataib Hezbollah fighters leave central Iraq after order",
+    "published": "2026-12-17T14:31:47+00:00"
    },
    {
-    "title": "Florida couple charged after pet raccoon kills baby at nursery",
-    "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+    "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+    "link": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.",
+    "published": "2026-12-17T14:26:48+00:00"
+   },
+   {
+    "title": "What's in the prime minister's 10-year plan?",
+    "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-    "published": "2026-12-16T17:46:06+00:00"
+    "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+    "published": "2026-12-17T14:24:29+00:00"
    },
    {
-    "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+    "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+    "link": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "New prime minister Eisenkot pledged to rein in settler violence, but his government is expanding illegal settlements.",
+    "published": "2026-12-17T14:13:23+00:00"
+   },
+   {
+    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-    "published": "2026-12-16T17:45:34+00:00"
+    "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+    "published": "2026-12-17T14:04:59+00:00"
    },
    {
-    "title": "After slow revolution, England run the Bullring",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
-    "published": "2026-12-16T17:30:54+00:00"
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "published": "2026-12-17T14:03:48+00:00"
    },
    {
-    "title": "How much money will the BBC get from the new licence fee?",
-    "link": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+    "title": "LIVE: US House votes to override Trump veto of Epstein bill",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
+    "source": "Al Jazeera",
+    "summary": "Amid controversy, Trump opposes Epstein records bill, saying it won't enhance public transparency as intended.",
+    "published": "2026-12-17T14:00:16+00:00"
+   },
+   {
+    "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+    "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
-    "published": "2026-12-16T17:30:17+00:00"
+    "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+    "published": "2026-12-17T13:52:29+00:00"
    },
    {
-    "title": "Shock exit for Rock but Doets survives double trouble",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+    "title": "Flu warning ahead of Christmas parties",
+    "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "summary": "Josh Rock suffers shock exit in the first round of the World Darts Championship as Kevin Doets survives some big trouble on his doubles to go through.",
-    "published": "2026-12-16T17:06:55+00:00"
-   },
-   {
-    "title": "Tommy Robinson given suspended jail sentence for harassing journalists",
-    "link": "https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Robinson used \"bully-boy, intimidatory tactics\" to frighten reporters Andrew Young and Jacob Dirnhuber.",
-    "published": "2026-12-16T16:56:12+00:00"
-   },
-   {
-    "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-    "source": "NPR",
-    "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-    "published": "2026-12-16T16:45:02+00:00"
-   },
-   {
-    "title": "What's behind Marvel's Avengers: Doomsday's bad reviews?",
-    "link": "https://www.bbc.co.uk/news/videos/crwy4d49p4gvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Film critics have delivered a stinging assessment of blockbuster Avengers: Doomsday following months of promotional hype.",
-    "published": "2026-12-16T16:44:56+00:00"
+    "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+    "published": "2026-12-17T13:38:04+00:00"
    }
   ],
   "World": [
    {
-    "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-    "link": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
+    "title": "Man who died with mix of drugs in system was in abusive relationship with NHS doctor, coroner told",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/17/luke-favaloro-inquest-drugs-nhs-doctor-relationship",
     "source": "The Guardian",
-    "summary": "Shoppers at The Range advised to change their passwords after payment card details accessed, while homewares retailer Lakeland reports separate hack Explainer: what to do if you’re caught in a data hack The owner of Homebase, Wilko and The Range has said…",
-    "published": "2026-12-16T19:24:46+00:00"
+    "summary": "Exclusive: Family of Luke Favaloro, 35, say they found no evidence of prescriptions of painkillers and sedatives listed in toxicology report The family of a man who died unexpectedly in the UK with a cocktail of painkillers and sedatives in his system have…",
+    "published": "2026-12-17T16:00:42+00:00"
    },
    {
-    "title": "Former Labour MP found guilty of sexually assaulting parliament staff member",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/16/former-labour-mp-found-guilty-of-sexually-assaulting-parliament-staff-member",
+    "title": "House overrides Trump’s veto of Epstein bill – live",
+    "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
     "source": "The Guardian",
-    "summary": "Conor McGinn, who was MP for St Helens North, kissed and groped woman at a London club in 2022 A former Labour MP has been found guilty of sexually assaulting a parliamentary member of staff. Conor McGinn, 42, was convicted on Wednesday of one count of sexual…",
-    "published": "2026-12-16T19:24:07+00:00"
+    "summary": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Full report: House votes to override Trump’s veto of Epstein Files Transparency Act Sign up for the Breaking News US…",
+    "published": "2026-12-17T15:57:51+00:00"
    },
    {
-    "title": "Israel approves new settlement expansion in occupied West Bank",
-    "link": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+    "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+    "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
     "source": "The Guardian",
-    "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel approved construction of thousands of new homes in the occupied West Bank on Wednesday and gave official status to three…",
-    "published": "2026-12-16T19:23:40+00:00"
+    "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to…",
+    "published": "2026-12-17T15:55:19+00:00"
    },
    {
-    "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x",
+    "title": "House votes to override Trump’s veto of Epstein Files Transparency Act",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
     "source": "The Guardian",
-    "summary": "Gunman who killed one person in Milwaukee mosque hailed as ‘hero’, ‘patriot’ and ‘saint’ after assault, study says Elon Musk should be called before Congress to explain anti-Muslim incitement on X, a study has concluded, after the platform was flooded with…",
-    "published": "2026-12-16T19:15:24+00:00"
+    "summary": "US president’s veto of bill compelling release of additional files related to late sex offender had sparked bipartisan criticism US politics live – latest updates Lawmakers in the US House of Representatives have voted to override Donald Trump’s last-minute…",
+    "published": "2026-12-17T15:52:24+00:00"
    },
    {
-    "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-    "link": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+    "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+    "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
     "source": "The Guardian",
-    "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists…",
-    "published": "2026-12-16T19:11:48+00:00"
+    "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs:…",
+    "published": "2026-12-17T15:49:29+00:00"
    },
    {
-    "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-    "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+    "title": "Republican lawyer group is behind push to install Trump-aligned judges",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
     "source": "The Guardian",
-    "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear…",
-    "published": "2026-12-16T19:05:49+00:00"
+    "summary": "Movement to elevate conservative judges by the Federalist Society has been inherited by another group – and tweaked In the spring of 2025, Donald Trump ripped on Leonard Leo , the influential conservative who had quietly and dramatically moved the federal…",
+    "published": "2026-12-17T15:42:06+00:00"
    },
    {
-    "title": "Senate Democrats push for ban on electric shock gloves bought by ICE",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/senate-democrats-electric-shock-gloves-ban-ice",
+    "title": "Tennessee woman fired over Charlie Kirk posts wins $400,000 settlement from state",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/tennessee-woman-fired-charlie-kirk-posts-wins-settlement",
     "source": "The Guardian",
-    "summary": "Gloves appear ordinary until officer presses a button, and electrodes produce painful shocks of up to 380 volts Two Senate Democrats are pushing for a ban on federal law enforcement officers using electric shock gloves that US Immigration and Customs…",
-    "published": "2026-12-16T19:04:56+00:00"
+    "summary": "Pam Owens was fired from her state government job after criticizing the late far-right commentator on social media A woman who was fired from her Tennessee government job over social media posts criticizing Charlie Kirk after the far-right political activist…",
+    "published": "2026-12-17T15:41:17+00:00"
+   },
+   {
+    "title": "Failing water companies to become public-owned or not-for-profit, says Burnham",
+    "link": "https://www.theguardian.com/business/2026/dec/17/failing-water-companies-public-owned-not-for-profit-burnham-10-year-plan",
+    "source": "The Guardian",
+    "summary": "PM says sector in England and Wales will shift to ‘mixed market’ and decisions taken ‘on a case-by-case basis’ Burnham promises to ‘build a more hopeful Britain’ by investing in young people UK politics live – latest updates Andy Burnham has said the…",
+    "published": "2026-12-17T15:32:21+00:00"
+   },
+   {
+    "title": "Burnham’s plan to replace Lords with elected senate risks royal showdown",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+    "source": "The Guardian",
+    "summary": "PM plans to replace unelected peers with chamber of national and regional representatives voted for in general elections • UK politics live – latest updates Andy Burnham has pledged to replace the House of Lords with a senate of the nations and regions by…",
+    "published": "2026-12-17T15:14:43+00:00"
+   },
+   {
+    "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+    "link": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+    "source": "The Guardian",
+    "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional…",
+    "published": "2026-12-17T15:12:49+00:00"
+   },
+   {
+    "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+    "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+    "source": "The Guardian",
+    "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that…",
+    "published": "2026-12-17T15:09:39+00:00"
+   },
+   {
+    "title": "Executive Alice Huang expected to be indicted over Nvidia scandal, Lutnick says",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+    "source": "The Guardian",
+    "summary": "US commerce secretary accused of boosting Nvidia at contentious hearing before Senate banking committee Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, told senators on Thursday…",
+    "published": "2026-12-17T15:03:56+00:00"
+   },
+   {
+    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "published": "2026-12-17T14:55:05+00:00"
+   },
+   {
+    "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+    "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+    "source": "The Guardian",
+    "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the…",
+    "published": "2026-12-17T14:54:44+00:00"
+   },
+   {
+    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+    "published": "2026-12-17T14:42:20+00:00"
+   },
+   {
+    "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+    "source": "The Guardian",
+    "summary": "If cyber-attacks cause a major breakdown to services or disrupt electronic payments, the public will rightly ask why Labor didn’t better warn them Get our daily political email , free app or daily news podcast At a barbecue on Saturday afternoon, I had the…",
+    "published": "2026-12-17T14:00:42+00:00"
+   },
+   {
+    "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
+    "source": "The Guardian",
+    "summary": "Child safety department says ‘restrictive practices’ necessary as Office of the Public Guardian argues boy’s treatment amounts to ‘executive detention’ Get our breaking news email , free app or daily news podcast A Queensland tribunal has rejected a bid to…",
+    "published": "2026-12-17T14:00:41+00:00"
+   },
+   {
+    "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
+    "link": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
+    "source": "The Guardian",
+    "summary": "Exclusive: Transparency experts say Allan Doensen’s payments expose ‘massive loophole’ in state donation laws, which place no cap on candidates’ contributions to their own campaigns Victorian election results: map and seat counts Get our daily political email…",
+    "published": "2026-12-17T14:00:40+00:00"
+   },
+   {
+    "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+    "link": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+    "source": "The Guardian",
+    "summary": "British promoter went from Brighton club nights to global stadiums, and brokered a series of major philanthropic events Harvey Goldsmith, the British concert promoter behind giant events such as Live Aid, has died aged 80 after a brief illness. A statement…",
+    "published": "2026-12-17T13:58:14+00:00"
+   },
+   {
+    "title": "HSBC prevents AI agents from accessing customer accounts",
+    "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+    "source": "The Guardian",
+    "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technology HSBC is preventing AI agents from accessing its customers’ accounts after warning that autonomous assistants could “go astray”. The leading…",
+    "published": "2026-12-17T13:33:05+00:00"
+   },
+   {
+    "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+    "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+    "source": "The Guardian",
+    "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that…",
+    "published": "2026-12-17T13:24:54+00:00"
+   },
+   {
+    "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+    "published": "2026-12-17T12:55:51+00:00"
+   },
+   {
+    "title": "Danish police seize seven reindeer from van and launch search for owner",
+    "link": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+    "source": "The Guardian",
+    "summary": "Animals were in small cages and being transported to Germany without paperwork, officers say Danish police are appealing for information after seizing seven reindeer from a van headed for Germany. The animals were discovered during a check at a motorway rest…",
+    "published": "2026-12-17T12:17:34+00:00"
+   },
+   {
+    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+    "source": "NPR",
+    "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+    "published": "2026-12-17T12:13:24+00:00"
+   }
+  ],
+  "Business": [
+   {
+    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+    "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+    "published": "2026-12-17T13:43:08+00:00"
+   },
+   {
+    "title": "Staff and customers relieved budget retailer Poundland saved",
+    "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
+    "published": "2026-12-17T13:35:42+00:00"
+   },
+   {
+    "title": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
+    "link": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
+    "source": "The Guardian",
+    "summary": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users Business live – latest updates The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social…",
+    "published": "2026-12-17T13:16:11+00:00"
+   },
+   {
+    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+    "published": "2026-12-17T12:02:26+00:00"
+   },
+   {
+    "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+    "source": "The Guardian",
+    "summary": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The…",
+    "published": "2026-12-17T12:00:38+00:00"
+   },
+   {
+    "title": "A company has been hacked and my data has been stolen - what should I do?",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+    "published": "2026-12-17T10:07:16+00:00"
+   },
+   {
+    "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+    "source": "NPR",
+    "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+    "published": "2026-12-17T10:00:00+00:00"
+   },
+   {
+    "title": "Rising demand for charity's food and fuel vouchers",
+    "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The charity Caring Cooks says an increasing number of working families are asking for support.",
+    "published": "2026-12-17T09:36:04+00:00"
+   },
+   {
+    "title": "What we know about Andy Burnham's 10-year plan",
+    "link": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+    "published": "2026-12-17T07:10:05+00:00"
+   },
+   {
+    "title": "'Life saver' soft play centres close as costs rise",
+    "link": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
+    "published": "2026-12-17T06:31:34+00:00"
+   },
+   {
+    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+    "published": "2026-12-17T06:22:05+00:00"
+   },
+   {
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "published": "2026-12-17T03:28:01+00:00"
+   },
+   {
+    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+    "published": "2026-12-17T02:23:09+00:00"
+   },
+   {
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "published": "2026-12-17T01:19:32+00:00"
+   },
+   {
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "published": "2026-12-17T00:18:13+00:00"
+   },
+   {
+    "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+    "published": "2026-12-17T00:01:02+00:00"
+   },
+   {
+    "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+    "source": "NPR",
+    "summary": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
+    "published": "2026-12-16T22:50:52+00:00"
+   },
+   {
+    "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
+    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+    "published": "2026-12-16T21:27:42+00:00"
+   },
+   {
+    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+    "published": "2026-12-16T21:15:58+00:00"
+   },
+   {
+    "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+    "link": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+    "source": "The Guardian",
+    "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020…",
+    "published": "2026-12-16T20:59:39+00:00"
    },
    {
     "title": "Over $200m worth of stolen Nvidia chips found in two trucks in California",
@@ -251,125 +512,11 @@
     "published": "2026-12-16T18:58:28+00:00"
    },
    {
-    "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
-    "source": "The Guardian",
-    "summary": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossing An Albanian fisher caught trying to smuggle 17 people into the UK on a sailing yacht has been jailed for three years and four months. Eno…",
-    "published": "2026-12-16T18:46:24+00:00"
-   },
-   {
-    "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
-    "link": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
-    "source": "The Guardian",
-    "summary": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future The BBC has been scrambling to work out whether it will be better off under the…",
-    "published": "2026-12-16T18:42:04+00:00"
-   },
-   {
-    "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-    "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-    "published": "2026-12-16T18:10:29+00:00"
-   },
-   {
-    "title": "Two arrests as Serious Fraud Office investigates courier firm Evri",
-    "link": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-    "source": "The Guardian",
-    "summary": "Staff members are alleged to have categorised parcels incorrectly so drivers would be paid less for their delivery Senior staff at the courier firm Evri have been accused of ripping off hundreds of delivery drivers to boost the company’s revenues as a fraud…",
-    "published": "2026-12-16T17:57:08+00:00"
-   },
-   {
-    "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
-    "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
-    "source": "The Guardian",
-    "summary": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached a 15-year low in December, missing analysts’ expectations, despite the dip in mortgage interest rates. The…",
-    "published": "2026-12-16T17:28:12+00:00"
-   },
-   {
-    "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
-    "link": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
-    "source": "The Guardian",
-    "summary": "Teacher was not justified in resorting to ‘humiliating violations’ because of high noise levels, court rules A Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) in fines and damages for taping shut the mouths of some of her six-year-old…",
-    "published": "2026-12-16T17:25:18+00:00"
-   },
-   {
-    "title": "Israel ‘inadvertently’ kills two UN peacekeepers in strike in southern Syria",
-    "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-    "source": "The Guardian",
-    "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed two Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria.…",
-    "published": "2026-12-16T16:58:54+00:00"
-   },
-   {
-    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-    "published": "2026-12-16T16:54:50+00:00"
-   },
-   {
-    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-    "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-    "source": "The Guardian",
-    "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the…",
-    "published": "2026-12-16T16:31:39+00:00"
-   },
-   {
-    "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-    "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-    "published": "2026-12-16T16:02:12+00:00"
-   },
-   {
-    "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-    "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-    "published": "2026-12-16T15:46:04+00:00"
-   },
-   {
-    "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-    "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-    "source": "The Guardian",
-    "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after…",
-    "published": "2026-12-16T15:43:40+00:00"
-   },
-   {
-    "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
-    "link": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
-    "source": "The Guardian",
-    "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience…",
-    "published": "2026-12-16T15:25:41+00:00"
-   },
-   {
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-    "published": "2026-12-16T14:22:58+00:00"
-   },
-   {
-    "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-    "published": "2026-12-16T14:21:56+00:00"
-   },
-   {
-    "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-    "source": "The Guardian",
-    "summary": "Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum Get our breaking news email , free app or daily news podcast Residents near a New South Wales goldmine have called for an independent…",
-    "published": "2026-12-16T14:00:41+00:00"
-   }
-  ],
-  "Business": [
-   {
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-    "published": "2026-12-16T19:05:16+00:00"
+    "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+    "source": "NPR",
+    "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
+    "published": "2026-12-16T18:37:36+00:00"
    },
    {
     "title": "Two arrested in fraud investigation at Evri",
@@ -379,161 +526,84 @@
     "published": "2026-12-16T16:53:13+00:00"
    },
    {
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-    "published": "2026-12-16T14:30:12+00:00"
-   },
-   {
     "title": "Travelodge criticised for ending bookings for rough sleepers",
     "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
     "published": "2026-12-16T14:12:01+00:00"
-   },
-   {
-    "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
-    "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
-    "published": "2026-12-16T12:59:23+00:00"
-   },
-   {
-    "title": "Why cyber hacking is helping revive technology many thought obsolete",
-    "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "A family business is helping Kodak's return to the international microfilm market.",
-    "published": "2026-12-16T12:39:36+00:00"
-   },
-   {
-    "title": "What is happening to UK prices?",
-    "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-    "published": "2026-12-16T12:28:25+00:00"
-   },
-   {
-    "title": "Kourtney Kardashian Barker’s gummy supplements brand sold for reported $1bn",
-    "link": "https://www.theguardian.com/business/2026/dec/16/kourtney-kardashian-barker-gummy-supplements-brand-lemme-sold-for-1bn",
-    "source": "The Guardian",
-    "summary": "Lemme, which the reality TV star co-founded in 2022, is bought by German rival The Quality Group Business live – latest updates The reality TV star Kourtney Kardashian Barker has sold her Lemme vitamin and supplement brand for a reported $1bn (£780m). The…",
-    "published": "2026-12-16T12:25:49+00:00"
-   },
-   {
-    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-    "published": "2026-12-16T12:01:59+00:00"
-   },
-   {
-    "title": "‘My children lost coverage too’: Trump’s Medicaid cuts leave healthcare workers reeling",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers",
-    "source": "The Guardian",
-    "summary": "Healthcare workers and medical facilities begin to feel impacts of Trump’s cuts to Medicaid and Medicare Angel Hendrickson works in home care in LaPorte, Indiana, caring for clients with debilitating illnesses. In January, Hendrickson, 27, became one of the…",
-    "published": "2026-12-16T12:00:37+00:00"
-   },
-   {
-    "title": "Is Christmas more expensive this year?",
-    "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
-    "published": "2026-12-16T11:50:47+00:00"
-   },
-   {
-    "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-    "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-    "source": "The Guardian",
-    "summary": "At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power…",
-    "published": "2026-12-16T11:01:36+00:00"
-   },
-   {
-    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-    "source": "NPR",
-    "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-    "published": "2026-12-16T11:00:00+00:00"
-   },
-   {
-    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "published": "2026-12-16T09:11:30+00:00"
-   },
-   {
-    "title": "Tesco plans grocery deliveries by drone",
-    "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-    "published": "2026-12-16T07:44:32+00:00"
-   },
-   {
-    "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-    "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-    "published": "2026-12-16T03:00:46+00:00"
-   },
-   {
-    "title": "BBC lawyers to question Trump under oath next month in defamation case",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-    "source": "NPR",
-    "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
-    "published": "2026-12-15T22:37:17+00:00"
-   },
-   {
-    "title": "Credit union closes as members' savings returned",
-    "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
-    "published": "2026-12-15T20:12:06+00:00"
-   },
-   {
-    "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
-    "link": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
-    "source": "The Guardian",
-    "summary": "Strategy from new CEO Meg O’Neill seeks ‘almost double’ returns of existing investment to drive debt reduction plan BP has pushed back its forecast for the global decline in oil and gas demand to 2035 as it set out plans to make bigger returns from fossil…",
-    "published": "2026-12-15T19:02:17+00:00"
-   },
-   {
-    "title": "Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January",
-    "link": "https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition",
-    "source": "The Guardian",
-    "summary": "The president will be interviewed for seven hours ‘on the record’ over a two-day period next month After months of legal wrangling, attorney correspondence and court hearings, representatives for Donald Trump finally agreed to dates – from 19 January to 20…",
-    "published": "2026-12-15T17:36:26+00:00"
-   },
-   {
-    "title": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-    "link": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-    "source": "The Guardian",
-    "summary": "Instead of joint communiques, multilateral declarations or policies, this summit was largely a commercial transaction Away from the video call with Vladimir Putin denying he had ever invaded Ukraine and the insistence by Xi Jinping that China’s dominance of…",
-    "published": "2026-12-15T17:03:47+00:00"
-   },
-   {
-    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-    "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-    "published": "2026-12-15T16:46:39+00:00"
-   },
-   {
-    "title": "Mis-sold car finance scheme scrapped - what happens now?",
-    "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
-    "published": "2026-12-15T15:22:51+00:00"
-   },
-   {
-    "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-    "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-    "published": "2026-12-15T15:14:24+00:00"
    }
   ],
   "Technology": [
+   {
+    "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+    "link": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+    "source": "The Guardian",
+    "summary": "Video game dupes are nothing new – but they’re surging thanks to AI, and sometimes even hitting the market before the original Get our weekend culture and lifestyle email Nas Nakarus’s video game is tedious – which is why it’s kind of genius. It’s called…",
+    "published": "2026-12-17T14:00:42+00:00"
+   },
+   {
+    "title": "England's esports team crowned champions of Europe",
+    "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+    "published": "2026-12-17T13:05:17+00:00"
+   },
+   {
+    "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+    "link": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+    "source": "The Guardian",
+    "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son…",
+    "published": "2026-12-17T12:02:40+00:00"
+   },
+   {
+    "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
+    "link": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
+    "source": "The Guardian",
+    "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ago, I put in months of hard sleep to test this bed-in-a-box Simba mattress. I…",
+    "published": "2026-12-17T10:00:08+00:00"
+   },
+   {
+    "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+    "link": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+    "source": "The Guardian",
+    "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high…",
+    "published": "2026-12-17T08:36:01+00:00"
+   },
+   {
+    "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+    "source": "The Guardian",
+    "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen…",
+    "published": "2026-12-17T06:00:05+00:00"
+   },
+   {
+    "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+    "source": "NPR",
+    "summary": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+    "published": "2026-12-16T23:19:17+00:00"
+   },
+   {
+    "title": "A round-up of this week's not-so-serious tech stories",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
+    "source": "NPR",
+    "summary": "This week on Machine Gods — the newest podcast from NPR — hosts Kevin Roose and Casey Newton unpack some not-so-serious tech stories that fell through the cracks.",
+    "published": "2026-12-16T22:54:00+00:00"
+   },
+   {
+    "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+    "source": "NPR",
+    "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software.",
+    "published": "2026-12-16T22:01:42+00:00"
+   },
+   {
+    "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+    "source": "The Guardian",
+    "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws…",
+    "published": "2026-12-16T19:09:31+00:00"
+   },
    {
     "title": "Meta planned to scan and destroy books to train AI systems, documents show",
     "link": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
@@ -549,17 +619,10 @@
     "published": "2026-12-16T17:00:49+00:00"
    },
    {
-    "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-    "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-    "source": "The Guardian",
-    "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the…",
-    "published": "2026-12-16T15:25:57+00:00"
-   },
-   {
     "title": "The 16 best gifts for minimalists who don’t need more clutter – from a slim backpack to better bath towels",
     "link": "https://www.theguardian.com/thefilter-us/2026/dec/02/best-holiday-gifts-ideas-minimalists",
     "source": "The Guardian",
-    "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered Visit our ultimate holiday gift…",
+    "summary": "From a sleek laptop backpack to the only knife set you need, these gifts will replace inferior alternatives – and last for years The best holiday gifts – tested by the Guardian Stuck on what to gift? Your questions answered If the minimalist in your life…",
     "published": "2026-12-16T15:19:12+00:00"
    },
    {
@@ -598,27 +661,6 @@
     "published": "2026-12-16T13:00:03+00:00"
    },
    {
-    "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-    "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-    "source": "The Guardian",
-    "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words…",
-    "published": "2026-12-16T11:08:31+00:00"
-   },
-   {
-    "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
-    "source": "The Guardian",
-    "summary": "Revelations expected to raise further questions over suitability to lead world’s most valuable AI chip company A timeline of Jensen Huang’s affair scandal, from quitting Nvidia to his return Nvidia’s Jensen Huang has reportedly admitted to having more affairs…",
-    "published": "2026-12-16T09:47:16+00:00"
-   },
-   {
-    "title": "Have you protected your passwords? What to do if you’re caught in a data hack",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
-    "source": "The Guardian",
-    "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Cyber-attacks are on the rise: how are you adapting? Hardly a day goes by without a data hack affecting a well-known organisation. The investment…",
-    "published": "2026-12-16T08:00:33+00:00"
-   },
-   {
     "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
     "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
@@ -640,25 +682,11 @@
     "published": "2026-12-16T06:02:47+00:00"
    },
    {
-    "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
-    "link": "https://www.theguardian.com/technology/2026/dec/16/apple-watch-release-series-12-ultra-4-live-rewind-siri-summaries-transcripts-privacy",
-    "source": "The Guardian",
-    "summary": "‘Serious’ privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved Apple has withheld the public release of controversial new features for its watch product that allow users to…",
-    "published": "2026-12-16T05:21:33+00:00"
-   },
-   {
     "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
     "link": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
     "source": "The Guardian",
     "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi…",
     "published": "2026-12-16T05:06:20+00:00"
-   },
-   {
-    "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
-    "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-    "source": "The Guardian",
-    "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the…",
-    "published": "2026-12-16T03:54:28+00:00"
    },
    {
     "title": "Watch: Trying out South Korea's free official AI chatbot",
@@ -668,42 +696,84 @@
     "published": "2026-12-15T23:08:57+00:00"
    },
    {
-    "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-    "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-    "source": "The Guardian",
-    "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international…",
-    "published": "2026-12-15T21:42:25+00:00"
-   },
-   {
     "title": "Tech Life",
     "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "summary": "A music streaming platform is banning fully AI-generated content.",
     "published": "2026-12-15T21:00:00+00:00"
-   },
-   {
-    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-    "published": "2026-12-15T18:02:43+00:00"
-   },
-   {
-    "title": "Tesla's self-driving system approved for whole of EU",
-    "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-    "published": "2026-12-15T14:06:38+00:00"
-   },
-   {
-    "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-    "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-    "source": "The Guardian",
-    "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the…",
-    "published": "2026-12-15T14:00:03+00:00"
    }
   ],
   "Science": [
+   {
+    "title": "Delight at first peat bog beaver release",
+    "link": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
+    "published": "2026-12-17T12:38:11+00:00"
+   },
+   {
+    "title": "Why does time speed up as we age? - video",
+    "link": "https://www.theguardian.com/science/video/2026/dec/17/time-travel-is-possible-heres-how-video",
+    "source": "The Guardian",
+    "summary": "Jim Al Khalili is a professor of theoretical physics, author and broadcaster. This year he will be giving the Royal Institution Christmas lectures, Britain’s most prestigious science lectures, in which he’ll be investigating the awe-inspiring science of time.…",
+    "published": "2026-12-17T12:03:31+00:00"
+   },
+   {
+    "title": "Why it matters that 2026 will become UK's warmest year on record",
+    "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead",
+    "published": "2026-12-17T11:41:37+00:00"
+   },
+   {
+    "title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+    "link": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
+    "source": "The Guardian",
+    "summary": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from…",
+    "published": "2026-12-17T08:55:55+00:00"
+   },
+   {
+    "title": "2026 will be UK's hottest year on record",
+    "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+    "published": "2026-12-17T07:12:25+00:00"
+   },
+   {
+    "title": "Time travel is possible. Here’s how - podcast",
+    "link": "https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast",
+    "source": "The Guardian",
+    "summary": "Jim Al-Khalili is a professor of theoretical physics, author and broadcaster. This year he will give the prestigious Royal Institution Christmas lectures, in which he will be investigating the awe-inspiring science of time. Science correspondent Nicola Davis…",
+    "published": "2026-12-17T05:00:05+00:00"
+   },
+   {
+    "title": "2026 expected to be UK's warmest year on record, Met Office says",
+    "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+    "published": "2026-12-17T00:51:09+00:00"
+   },
+   {
+    "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+    "link": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+    "source": "The Guardian",
+    "summary": "Clinical trial to assess efficacy of Tamiflu in sickest patients finds it may cause harm A common antiviral treatment for the flu does not improve survival in critically ill patients and may even cause harm, according to a clinical trial that assessed the…",
+    "published": "2026-12-16T23:30:57+00:00"
+   },
+   {
+    "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+    "link": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+    "source": "The Guardian",
+    "summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists…",
+    "published": "2026-12-16T19:11:48+00:00"
+   },
+   {
+    "title": "How London’s foxes learned to outfox their country cousins and urban rivals",
+    "link": "https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals",
+    "source": "The Guardian",
+    "summary": "City residents are familiar with confident urban colonies – and now a study proves their resourcefulness and ingenuity Foxes are no newcomers to London, having colonised the capital more than 90 years ago and formed, in the process, one of the world’s oldest…",
+    "published": "2026-12-16T18:11:18+00:00"
+   },
    {
     "title": "Charting a comeback for one of Scotland's rarest birds",
     "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
@@ -719,11 +789,11 @@
     "published": "2026-12-16T16:10:04+00:00"
    },
    {
-    "title": "What can slime mould teach us about intelligence? - video",
-    "link": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
+    "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+    "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
     "source": "The Guardian",
-    "summary": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate…",
-    "published": "2026-12-16T10:55:46+00:00"
+    "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words…",
+    "published": "2026-12-16T11:08:31+00:00"
    },
    {
     "title": "Dramatic rise in pigs slaughtered using ‘cruel’ gassing method prompts call for ban",
@@ -737,13 +807,6 @@
     "link": "https://www.theguardian.com/science/2026/dec/16/rare-jurassic-fossils--dorset-saved-for-uk",
     "source": "The Guardian",
     "summary": "Exclusive: five museums secure collection of 81 specimens, some of which may have been discovered by pioneering fossil hunter Mary Anning In a cramped museum storeroom in Lyme Regis, Paul Davis, a palaeontologist and geology curator, is sorting through boxes…",
-    "published": "2026-12-16T06:00:31+00:00"
-   },
-   {
-    "title": "The plants with ingenious defences against butterfly eggs",
-    "link": "https://www.theguardian.com/science/2026/dec/16/plant-aristolochia-birdwing-butterfly-eggs-caterpillars",
-    "source": "The Guardian",
-    "summary": "Some aristolochia have developed a pre-emptive strike in the battle with leaf-devouring birdwing caterpillars Caterpillars can strip plant leaves bare, but one plant has fought back with a unique defence: it eliminates the eggs of caterpillars before they…",
     "published": "2026-12-16T06:00:31+00:00"
    },
    {
@@ -808,242 +871,256 @@
     "source": "BBC News",
     "summary": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
     "published": "2026-12-15T06:11:26+00:00"
-   },
-   {
-    "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
-    "link": "https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast",
-    "source": "The Guardian",
-    "summary": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate…",
-    "published": "2026-12-15T05:00:13+00:00"
-   },
-   {
-    "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-    "published": "2026-12-15T04:14:31+00:00"
-   },
-   {
-    "title": "A North Carolina county uses a dog to smell for water pollution",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
-    "source": "NPR",
-    "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
-    "published": "2026-12-14T21:57:08+00:00"
-   },
-   {
-    "title": "New environment minister appointed to tackle climate change challenge",
-    "link": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
-    "published": "2026-12-14T19:30:30+00:00"
-   },
-   {
-    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-    "source": "NPR",
-    "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-    "published": "2026-12-14T19:04:49+00:00"
-   },
-   {
-    "title": "Geminid meteor shower peaks in one of the most active displays of the year",
-    "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
-    "published": "2026-12-14T08:12:34+00:00"
-   },
-   {
-    "title": "Starwatch: Early risers are in for a treat as Venus brightens the pre-dawn",
-    "link": "https://www.theguardian.com/science/2026/dec/14/starwatch-early-risers-treat-venus-brightens-pre-dawn",
-    "source": "The Guardian",
-    "summary": "The brilliance of the ‘morning star’ means it will soon be visible even from the middle of a town Up before sunrise this week? Then you are in for a treat. The brilliant light of Venus will be visible even from the middle of a town. The chart shows the view…",
-    "published": "2026-12-14T06:00:25+00:00"
-   },
-   {
-    "title": "Trump, Putin and Xi: I fear the world’s biggest nuclear powers are recklessly weaponising the cosmos | Simon Tisdall",
-    "link": "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi",
-    "source": "The Guardian",
-    "summary": "They don’t seem content with merely destroying Earth. It’s hard to fathom the mentality that believes any of this is remotely necessary or safe China’s unprecedented test of an advanced space-based weapon , Russia’s reported plan to deploy a nuclear-armed…",
-    "published": "2026-12-14T05:00:23+00:00"
-   },
-   {
-    "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-    "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
-    "published": "2026-12-14T01:09:17+00:00"
    }
   ],
   "Sports": [
    {
-    "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
-    "link": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
+    "title": "Nortje’s late salvo sparks England collapse after Duckett dazzles: first Test, day one – live reaction",
+    "link": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
     "source": "The Guardian",
-    "summary": "⚽ Carabao Cup updates from 8pm GMT kick-off ⚽ Live scores | Ekitiké’s return delayed | Email Scott Andoni Iraola speaks to Sky and is nothing if not honest. “This is the same approach … when we faced Spurs and Chelsea … also allows us to have a strong bench ……",
-    "published": "2026-12-16T19:32:39+00:00"
+    "summary": "Ben Duckett scored 94 but Anrich Nortje’s six wickets restricted England to 342 for nine on day one Time for the anthems. I’m getting rather excited about this. What a time for the red-ball lovers. Yeah, yeah, yeah the PSL and IPL are chucking bills left,…",
+    "published": "2026-12-17T16:06:33+00:00"
    },
    {
-    "title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
-    "link": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+    "title": "English cricket brings in financial controls to stop counties relying on Lord’s handouts",
+    "link": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
     "source": "The Guardian",
-    "summary": "⚽ Updates from 8pm GMT games as league stage concludes ⚽ Top 100 players in the world | Live table | Email Niall Bayern Munich: Mahmutovic, Gwinn, Viggosdottir, Ballisager, Kett, Zadrazil, Amani, Dallmann, Harder, Buhl, Tanikawa. Subs: Klink, Gilles,…",
-    "published": "2026-12-16T19:30:54+00:00"
+    "summary": "Penalties and points deductions if losses over £1.5m a season Sussex were placed in special measures last season The England and Wales Cricket Board has introduced new financial controls that will prevent counties losing more than £1.5m a season and require…",
+    "published": "2026-12-17T16:05:02+00:00"
    },
    {
-    "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+    "title": "World Darts Championship schedule and results",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
-    "published": "2026-12-16T19:05:54+00:00"
+    "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+    "published": "2026-12-17T15:32:39+00:00"
    },
    {
-    "title": "India to tour Ireland for first time in 21 years",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
+    "title": "Edwards in Norwich frame as Canaries assess options",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
-    "published": "2026-12-16T18:12:38+00:00"
+    "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
+    "published": "2026-12-17T14:54:53+00:00"
    },
    {
-    "title": "Watford owner Pozzo in talks to sell Championship club",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+    "title": "Baloucoune returns as provinces name URC line-ups",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqy7rrpkdrr8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
-    "published": "2026-12-16T17:59:05+00:00"
+    "summary": "Robert Baloucoune, fresh from a star turn for Ireland in November, returns to the Ulster starting line-up for Friday's United Rugby Championship match against Ospreys.",
+    "published": "2026-12-17T14:32:22+00:00"
    },
    {
-    "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+    "title": "Rangers' Neil out for two months after operation",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
-    "published": "2026-12-16T17:57:44+00:00"
+    "summary": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
+    "published": "2026-12-17T14:20:42+00:00"
    },
    {
-    "title": "Some football clubs have looked to profit from associated charities, report claims",
-    "link": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
+    "title": "Talksport apologises for Nicholas' suicide remark",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+    "published": "2026-12-17T13:17:53+00:00"
+   },
+   {
+    "title": "Smith poised to join Hearn's expanding rugby stable",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster",
+    "published": "2026-12-17T13:17:33+00:00"
+   },
+   {
+    "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+    "link": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
     "source": "The Guardian",
-    "summary": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to…",
-    "published": "2026-12-16T17:56:32+00:00"
+    "summary": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace and Manchester United was some of the…",
+    "published": "2026-12-17T13:00:38+00:00"
    },
    {
-    "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
-    "link": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
+    "title": "England's World Cup group stage TV picks revealed",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
-    "published": "2026-12-16T17:52:08+00:00"
+    "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
+    "published": "2026-12-17T13:00:10+00:00"
    },
    {
-    "title": "Arsenal agree deal to appoint Cushing as manager",
-    "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-    "published": "2026-12-16T17:22:44+00:00"
-   },
-   {
-    "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
-    "link": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
+    "title": "Bucs star Bucky Irving excused from team after erratic social media posts hinting at retirement",
+    "link": "https://www.theguardian.com/sport/2026/dec/17/bucky-irving-retirement-posts-tampa-bay-buccaneers",
     "source": "The Guardian",
-    "summary": "Cushing poised to take charge after winter break He won WSL with Manchester City in 2016 Arsenal Women have agreed a deal with ­Denver Summit that will allow Nick Cushing to become their head coach. The Englishman has a contract until 2028 with the NWSL side…",
-    "published": "2026-12-16T17:17:47+00:00"
+    "summary": "Instagram post: ‘At 24, I’m closing a chapter’ Bowles says player is ‘going through some things’ Irving is fourth-leading rusher in the NFL Tampa Bay Buccaneers running back Bucky Irving was excused from the team for personal reasons Wednesday as he made…",
+    "published": "2026-12-17T12:55:54+00:00"
    },
    {
-    "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
-    "link": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
+    "title": "Ten years of VAR in football: which decisions angered or delighted you?",
+    "link": "https://www.theguardian.com/football/2026/dec/17/ten-years-var-football-decisions-video-technology",
     "source": "The Guardian",
-    "summary": "Old Trafford head coach becomes a racehorse part-owner Ferguson fallout over horse began club’s precipitous slide Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility…",
-    "published": "2026-12-16T17:11:03+00:00"
+    "summary": "The video technology made its controversial debut in 2016. Which interventions from the last decade stand out? A lot of things changed in 2016. Donald Trump was elected, the people of the United Kingdom voted to leave the European Union, and football fans…",
+    "published": "2026-12-17T12:45:44+00:00"
    },
    {
-    "title": "All you need to know about World Darts Championship",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cr9d7ved64n3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "All the tournament details for the 2027 World Darts Championship at London's Alexandra Palace.",
-    "published": "2026-12-16T16:43:36+00:00"
-   },
-   {
-    "title": "Scheffler equals Woods record with fifth PGA Tour award",
-    "link": "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "Scottie Scheffler is crowned the PGA Tour's player of the year, equalling Tiger Woods' record of five consecutive wins.",
-    "published": "2026-12-16T16:38:16+00:00"
-   },
-   {
-    "title": "Unrivaled heads west as Santa Monica OKs 15-year deal for women’s 3x3 league",
-    "link": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move",
+    "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+    "link": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
     "source": "The Guardian",
-    "summary": "Women’s 3x3 basketball league signs 15-year lease Historic Barker Hangar to become league’s new home Unrivaled recently valued at $650m after two years Unrivaled is heading west as the 3x3 basketball league is moving its headquarters to California in 2028.…",
-    "published": "2026-12-16T16:31:51+00:00"
+    "summary": "The England Under-23 forward opens up on the aftermath of her operation and the journey back to the pitch Stubborn. That is the word used by Lenna Gunning-Williams when asked what she learned about herself while recovering from brain surgery this year.…",
+    "published": "2026-12-17T12:10:37+00:00"
    },
    {
-    "title": "‘Create real drama’: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
-    "link": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+    "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
+    "published": "2026-12-17T12:03:43+00:00"
+   },
+   {
+    "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
+    "link": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
     "source": "The Guardian",
-    "summary": "Spain last hosted event at Valderrama in 1997 ‘It’s an incredible honour to help design the course’ Rory McIlroy will help to design the course for the 2031 Ryder Cup in Spain. The six-time major champion will collaborate with the renowned golf architect Gil…",
-    "published": "2026-12-16T16:24:10+00:00"
+    "summary": "Battles all over the pitch at BC Place will go a long way toward determining who will take home the season’s biggest prize At last, after an unusually stop/start season, MLS wraps up its 2026 action with its main event. Vancouver is a fascinating site for MLS…",
+    "published": "2026-12-17T12:00:38+00:00"
    },
    {
-    "title": "Fifa to revamp Peace Prize after Trump controversy",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+    "title": "Ferrari want 'confident humility' from new team boss",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-    "published": "2026-12-16T16:06:39+00:00"
+    "summary": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+    "published": "2026-12-17T11:55:07+00:00"
    },
    {
-    "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+    "title": "Russo scores hat-trick as Arsenal thrash Inter",
+    "link": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-    "published": "2026-12-16T16:05:17+00:00"
+    "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
+    "published": "2026-12-17T11:53:02+00:00"
    },
    {
-    "title": "Root reacts to Baker becoming IPL's most expensive England player",
-    "link": "https://www.bbc.co.uk/sport/cricket/videos/c60mdee4nrmzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "England Test captain Joe Root reflects on Sonny Baker becoming the most expensive England player in Indian Premier League history.",
-    "published": "2026-12-16T16:01:58+00:00"
-   },
-   {
-    "title": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
-    "link": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
+    "title": "The Football Daily Christmas Awards 2026",
+    "link": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
     "source": "The Guardian",
-    "summary": "The 21-year-old snapped up by Delhi Capitals Spencer Johnson joins Lucknow for $337,000 Mahli Beardman has scooped a handsome pay-day after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League…",
-    "published": "2026-12-16T15:51:09+00:00"
+    "summary": "Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in our old guise, we would bang on about becoming so jaded that we’d…",
+    "published": "2026-12-17T11:30:40+00:00"
    },
    {
-    "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
-    "link": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+    "title": "Belgian FA considers legal action against Fifa over Balogun",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+    "published": "2026-12-17T11:05:43+00:00"
+   },
+   {
+    "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+    "link": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino",
     "source": "The Guardian",
-    "summary": "Fans will need extra subscription for Champions League Skydance could show elite tournament on Channel 5 TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after the channel’s acquisition by the US giant Paramount…",
-    "published": "2026-12-16T15:36:32+00:00"
+    "summary": "Chief of global development may reassess after election Wenger condemned World Cup sell-off project Arsène Wenger has agreed to stay on as Fifa’s chief of global development, despite a break clause in his contract at the end of this month, after making strong…",
+    "published": "2026-12-17T11:00:40+00:00"
    },
    {
-    "title": "Batter McKinney ruled out of England tour",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
+    "title": "Allianz Stadium to stage more events to boost revenue",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "summary": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
-    "published": "2026-12-16T15:26:19+00:00"
+    "summary": "The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring \"meaningful benefits\" for both England rugby and the local area.",
+    "published": "2026-12-17T10:52:11+00:00"
    },
    {
-    "title": "Prince William gets royal with it as Aston Villa’s financial woes test his patience",
-    "link": "https://www.theguardian.com/football/2026/dec/16/prince-william-aston-villa-football-daily-newsletter",
+    "title": "Who is England's new batter Asa Tribe?",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "Asa Tribe is the first Glamorgan player since Simon Jones in 2005 to win an England Test cap.",
+    "published": "2026-12-17T10:50:41+00:00"
+   },
+   {
+    "title": "McIlroy goes close to hole-in-one with putter",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+    "published": "2026-12-17T10:44:15+00:00"
+   },
+   {
+    "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+    "link": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
     "source": "The Guardian",
-    "summary": "British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they have repeatedly stuck their nebs into contentious institutions, policies and public…",
-    "published": "2026-12-16T15:19:21+00:00"
-   },
-   {
-    "title": "Formula 2 champion Dunne moves to IndyCar for 2027",
-    "link": "https://www.bbc.co.uk/sport/motorsport/articles/cq9vwxgyvgrwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "Formula 2 champion Alex Dunne will move to IndyCar in the United States in 2027 as he signs with Dale Coyne Racing.",
-    "published": "2026-12-16T15:08:21+00:00"
-   },
-   {
-    "title": "Five sports added to Ahmedabad Commonwealth Games",
-    "link": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "summary": "Archery, badminton, shooting, squash and wrestling are confirmed for the 2030 Commonwealth Games, with the full line-up to be announced next year.",
-    "published": "2026-12-16T15:05:52+00:00"
+    "summary": "Pacy Frenchman open to initial loan move United blocked in bid to sign Jean-Philippe Mateta Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look set to be thwarted…",
+    "published": "2026-12-17T10:25:31+00:00"
    }
   ],
   "Health": [
+   {
+    "title": "Dads learn how to do their daughters' hair",
+    "link": "https://www.bbc.co.uk/news/videos/c35y1nn47n7wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The club was created to help men learn how do to their daughters hair.",
+    "published": "2026-12-17T14:11:52+00:00"
+   },
+   {
+    "title": "The dads trading school-run hair nightmares for lessons in plaits",
+    "link": "https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "The Dad Do Club was created to help men learn how do to their daughters hair.",
+    "published": "2026-12-17T14:07:02+00:00"
+   },
+   {
+    "title": "Why are we shy, and can we change? – podcast",
+    "link": "https://www.theguardian.com/australia-news/audio/2026/dec/17/why-are-we-shy-and-can-we-change-full-story-podcast",
+    "source": "The Guardian",
+    "summary": "As Christmas party season approaches, the shy among us may be dreading the intense pressure to socialise at drinks, dinners and secret Santa swaps. It got the Science Weekly team thinking: what is shyness? And is it something you can overcome? Madeleine…",
+    "published": "2026-12-17T14:00:43+00:00"
+   },
+   {
+    "title": "Forget the resolutions. 5 shifts to unlock joy",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+    "source": "NPR",
+    "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+    "published": "2026-12-17T12:00:00+00:00"
+   },
+   {
+    "title": "'Walking soccer' keeps athletes on the field into old age",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+    "source": "NPR",
+    "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+    "published": "2026-12-17T10:06:00+00:00"
+   },
+   {
+    "title": "U.S. life expectancy hits another all-time high",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+    "source": "NPR",
+    "summary": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.",
+    "published": "2026-12-17T09:24:27+00:00"
+   },
+   {
+    "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+    "link": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+    "published": "2026-12-17T07:25:12+00:00"
+   },
+   {
+    "title": "'We're essentially still kids': The young Scots facing homelessness",
+    "link": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+    "published": "2026-12-17T05:58:29+00:00"
+   },
+   {
+    "title": "NHS warns 'critically low' blood stocks could lead to surgery cancellations",
+    "link": "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.",
+    "published": "2026-12-17T03:09:13+00:00"
+   },
+   {
+    "title": "The Documentary",
+    "link": "https://www.bbc.co.uk/sounds/play/w3ctb25b?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "What's it like to be a child in Gaza?",
+    "published": "2026-12-17T03:00:00+00:00"
+   },
+   {
+    "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+    "link": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "summary": "While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.",
+    "published": "2026-12-17T01:20:21+00:00"
+   },
    {
     "title": "Calls for public inquiry over new maternity hospital delays",
     "link": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
@@ -1134,83 +1211,6 @@
     "source": "The Guardian",
     "summary": "Dermatologists weigh in on the social media debate of whether you should use a washcloth to clean your body and share other best practices for showering Tell us: what are the unusual ways you get together with friends? Not everyone’s shower routine is the…",
     "published": "2026-12-15T17:53:55+00:00"
-   },
-   {
-    "title": "The Casey report lays bare the failures in social care for all to see. Now our leaders have no excuse |. Frances Ryan",
-    "link": "https://www.theguardian.com/commentisfree/2026/dec/15/social-care-louise-casey-report-england",
-    "source": "The Guardian",
-    "summary": "Today’s analysis of the state of care in England is shocking, but what is needed is simple: a system that offers help and dignity, not chaos and injustice When Louise Casey’s long-anticipated report called for a “ reckoning ” for England’s social care system…",
-    "published": "2026-12-15T16:08:00+00:00"
-   },
-   {
-    "title": "Nurses and midwives warned against snooping on patient records",
-    "link": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.",
-    "published": "2026-12-15T11:00:43+00:00"
-   },
-   {
-    "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-    "link": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
-    "published": "2026-12-15T10:02:22+00:00"
-   },
-   {
-    "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-    "source": "NPR",
-    "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-    "published": "2026-12-15T10:00:00+00:00"
-   },
-   {
-    "title": "It’s tweakmas: wealthy shoppers head for Botox in Harrods while Christmas shopping",
-    "link": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
-    "source": "The Guardian",
-    "summary": "Affluent shoppers splashing out up to £12,000 on treatments at department stores during festive spending sprees Wealthy shoppers are increasingly getting a Botox fix alongside their Christmas shopping, with aesthetic clinics inside luxury department stores…",
-    "published": "2026-12-15T08:53:15+00:00"
-   },
-   {
-    "title": "Burnham plans to embed AI across UK public services and economy",
-    "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-    "source": "The Guardian",
-    "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be embedded in every part of the…",
-    "published": "2026-12-15T07:33:37+00:00"
-   },
-   {
-    "title": "Is it OK to let children try a sip of alcohol over Christmas? Study sheds light on possible effects",
-    "link": "https://www.theguardian.com/society/2026/dec/15/letting-children-taste-alcohol-greater-risk-unsupervised-drinking-later-study",
-    "source": "The Guardian",
-    "summary": "Children given sip of alcohol before age of 13 more likely to drink without parental permission in adolescence, study finds Is it OK to offer the children a sip of sherry at Christmas or a drop of champagne on New Year’s Eve? It is a debate that resurfaces…",
-    "published": "2026-12-15T06:00:15+00:00"
-   },
-   {
-    "title": "‘A constant battle’: the problems with the social care system in England – by those who use it",
-    "link": "https://www.theguardian.com/society/2026/dec/15/problem-social-care-england-relatives-share-experiences-louise-casey",
-    "source": "The Guardian",
-    "summary": "Service users share their experiences of a seemingly broken system as Louise Casey releases the first part of her report Social care in England ‘fundamentally flawed’, Louise Casey’s damning report finds Casey’s righteous anger at mountain of dysfunction…",
-    "published": "2026-12-15T05:00:12+00:00"
-   },
-   {
-    "title": "Casey’s righteous anger at mountain of dysfunction propped up by unpaid carers",
-    "link": "https://www.theguardian.com/society/2026/dec/15/louise-casey-anger-adult-social-care-report-england",
-    "source": "The Guardian",
-    "summary": "Report on adult social care in England says £50bn system dismally fails people – and needs root and branch reform Social care in England ‘fundamentally flawed’, Louise Casey’s damning report finds ‘A constant battle’: the problems with the social care system…",
-    "published": "2026-12-15T00:01:06+00:00"
-   },
-   {
-    "title": "Social care in England ‘fundamentally flawed’, Louise Casey’s damning report finds",
-    "link": "https://www.theguardian.com/society/2026/dec/15/social-care-england-fundamentally-flawed-louise-casey-damning-report",
-    "source": "The Guardian",
-    "summary": "PM urged to overhaul broken and dysfunctional adult system that is far less generous than comparable countries Analysis: Casey’s righteous anger at mountain of dysfunction propped up by unpaid carers ‘A constant battle’: the problems with the social care…",
-    "published": "2026-12-15T00:01:05+00:00"
-   },
-   {
-    "title": "Caesareans under general anaesthetic 60% more likely in deprived areas",
-    "link": "https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas",
-    "source": "The Guardian",
-    "summary": "Study of 180,000 women in Scotland over a decade finds disparity across planned and unplanned caesarean births Women from deprived areas are almost 60% more likely to be given a general anaesthetic for a caesarean birth, and are more likely to have a…",
-    "published": "2026-12-14T23:01:04+00:00"
    }
   ]
  }
